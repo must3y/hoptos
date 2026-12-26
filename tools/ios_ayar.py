@@ -40,7 +40,15 @@ sub(APP / "App.xcodeproj" / "project.pbxproj", [
     (r'TARGETED_DEVICE_FAMILY = "1,2";', "TARGETED_DEVICE_FAMILY = 1;"),
     (r"IPHONEOS_DEPLOYMENT_TARGET = [^;]*;", "IPHONEOS_DEPLOYMENT_TARGET = 16.0;"),
 ])
-sub(APP / "Podfile", [(r"platform :ios, '[0-9.]*'", "platform :ios, '16.0'")])
+# Yeni Xcode iOS 15'in altını kabul etmiyor; Capacitor parçaları 14.0 ile geldiği için onlar da 16.0'a çekilir
+sub(APP / "Podfile", [
+    (r"platform :ios, '[0-9.]*'", "platform :ios, '16.0'"),
+    (r"( *)assertDeploymentTarget\(installer\)\n", r"""\1assertDeploymentTarget(installer)
+\1(installer.pods_project.targets + [installer.pods_project]).each do |t|
+\1  t.build_configurations.each { |c| c.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.0' }
+\1end
+"""),
+])
 
 art = APP / "App" / "Assets.xcassets"
 shutil.copy(ROOT / "ios-assets" / "icon-1024.png", art / "AppIcon.appiconset" / "AppIcon-512@2x.png")

@@ -22,9 +22,12 @@ workflows:
           npm ci --no-audit --no-fund
       - name: iOS projesini oluştur
         script: |
-          npx cap add ios
+          npx cap add ios --packagemanager CocoaPods
           python3 tools/ios_ayar.py "$(node -p "require('./package.json').version")" "$BUILD_NUMBER"
           npx cap sync ios
+          # Dakika harcamadan önce kontrol: iOS 27 sahne kaydı var mı, en düşük iOS sürümü doğru mu
+          grep -q UIApplicationSceneManifest ios/App/App/Info.plist
+          ! grep -E "IPHONEOS_DEPLOYMENT_TARGET = ([0-9]|1[0-5])\." ios/App/Pods/Pods.xcodeproj/project.pbxproj ios/App/App.xcodeproj/project.pbxproj
       - name: İmzalama
         script: xcode-project use-profiles
       - name: Derle
