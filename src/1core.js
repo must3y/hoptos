@@ -9,9 +9,14 @@ const angd = (a, b) => { let d = (b - a) % TAU; if (d > PI) d -= TAU; if (d < -P
 
 /* ── Kayıt ── */
 const KEY = 'hoptos1';
+/* Mağaza uygulamasında kayıt telefonun kalıcı deposuna da yazılır; tarayıcı deposu silinirse oradan döner */
+const APP = window.Capacitor?.isNativePlatform?.() ? window.Capacitor : null;
+if (APP) try { if (!localStorage.getItem(KEY)) { const r = await Promise.race([APP.nativePromise('Preferences', 'get', { key: KEY }), new Promise(f => setTimeout(f, 1500))]); if (r?.value) localStorage.setItem(KEY, r.value) } } catch { }
+let keepT = 0; const keepSave = () => { clearTimeout(keepT); keepT = 0; APP.nativePromise('Preferences', 'set', { key: KEY, value: JSON.stringify(save) }).catch(() => { }) };
 const save = Object.assign({ akce: 0, up: {}, done: {}, stat: {}, hero: 'tos', map: 0, dif: 0, wins: {}, best: 0, mv: .7, sv: .8, vib: true, cs: 1, chal: '', mode: 'yol', cw: {}, dd: '', db: {}, off: {}, seen: {}, fk: {}, skin: {}, own: {}, lang: '', q: -1, tut: 0 }, (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {} } catch { return {} } })());
 if (save.mute !== undefined) { if (save.mute) save.mv = save.sv = 0; delete save.mute }
-const store = () => { try { localStorage.setItem(KEY, JSON.stringify(save)) } catch { } };
+const store = () => { try { localStorage.setItem(KEY, JSON.stringify(save)) } catch { } if (APP && !keepT) keepT = setTimeout(keepSave, 800) };
+if (APP) document.addEventListener('visibilitychange', () => { if (document.hidden && keepT) keepSave() });
 
 /* ── Çizim motoru ── */
 const app = $('app'), ov = $('ov'), ox = ov.getContext('2d');

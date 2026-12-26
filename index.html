@@ -184,9 +184,14 @@ const angd = (a, b) => { let d = (b - a) % TAU; if (d > PI) d -= TAU; if (d < -P
 
 /* ── Kayıt ── */
 const KEY = 'hoptos1';
+/* Mağaza uygulamasında kayıt telefonun kalıcı deposuna da yazılır; tarayıcı deposu silinirse oradan döner */
+const APP = window.Capacitor?.isNativePlatform?.() ? window.Capacitor : null;
+if (APP) try { if (!localStorage.getItem(KEY)) { const r = await Promise.race([APP.nativePromise('Preferences', 'get', { key: KEY }), new Promise(f => setTimeout(f, 1500))]); if (r?.value) localStorage.setItem(KEY, r.value) } } catch { }
+let keepT = 0; const keepSave = () => { clearTimeout(keepT); keepT = 0; APP.nativePromise('Preferences', 'set', { key: KEY, value: JSON.stringify(save) }).catch(() => { }) };
 const save = Object.assign({ akce: 0, up: {}, done: {}, stat: {}, hero: 'tos', map: 0, dif: 0, wins: {}, best: 0, mv: .7, sv: .8, vib: true, cs: 1, chal: '', mode: 'yol', cw: {}, dd: '', db: {}, off: {}, seen: {}, fk: {}, skin: {}, own: {}, lang: '', q: -1, tut: 0 }, (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {} } catch { return {} } })());
 if (save.mute !== undefined) { if (save.mute) save.mv = save.sv = 0; delete save.mute }
-const store = () => { try { localStorage.setItem(KEY, JSON.stringify(save)) } catch { } };
+const store = () => { try { localStorage.setItem(KEY, JSON.stringify(save)) } catch { } if (APP && !keepT) keepT = setTimeout(keepSave, 800) };
+if (APP) document.addEventListener('visibilitychange', () => { if (document.hidden && keepT) keepSave() });
 
 /* ── Çizim motoru ── */
 const app = $('app'), ov = $('ov'), ox = ov.getContext('2d');
@@ -911,7 +916,7 @@ function setHero(id) { if (rig && rig.root.parent === heroG) heroG.remove(rig.ro
 const portalM = new T.Mesh(new T.PlaneGeometry(3.2, 4.9), new T.ShaderMaterial({ side: T.DoubleSide, transparent: true, depthWrite: false, uniforms: { uT: U.uT, uN: { value: noiseTex } }, vertexShader: `varying vec2 v;void main(){v=uv*2.-1.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`, fragmentShader: `varying vec2 v;uniform float uT;uniform sampler2D uN;void main(){float r=length(v*vec2(1.,1.05)),a=atan(v.y,v.x);float n=texture2D(uN,vec2(a*.159*2.+r*.55-uT*.13,r*.35-uT*.21)).r;float s=smoothstep(.44,.5,n+(.5-r)*.12);vec3 c=mix(vec3(.05,.42,.62),vec3(.16,.88,.78),s);c=mix(c,vec3(1.,.97,.8),smoothstep(.62,.66,n+(.45-r)*.3));gl_FragColor=vec4(c,.94);\n#include <colorspace_fragment>\n}` })); portalM.visible = false; portalM.renderOrder = 2; scene.add(portalM);
 /* ═════════ SES ═════════ */
 let AC, mas, mus, fxb, nbuf; const vol = () => { if (!AC) return; mus.gain.value = .55 * save.mv ** 1.5; fxb.gain.value = 1.15 * save.sv ** 1.5 };
-function audio() { if (AC) { AC.state === 'suspended' && AC.resume(); return } try { AC = new (window.AudioContext || webkitAudioContext)(); mas = AC.createGain(); mas.gain.value = .55; const cp = AC.createDynamicsCompressor(); mas.connect(cp).connect(AC.destination); mus = AC.createGain(); mus.connect(mas); fxb = AC.createGain(); fxb.connect(mas); vol(); nbuf = AC.createBuffer(1, 22050, 22050); const d = nbuf.getChannelData(0); for (let i = 0; i < d.length; i++)d[i] = random() * 2 - 1 } catch { AC = null } }
+function audio() { if (AC) { AC.state !== 'running' && AC.resume(); return } try { AC = new (window.AudioContext || webkitAudioContext)(); mas = AC.createGain(); mas.gain.value = .55; const cp = AC.createDynamicsCompressor(); mas.connect(cp).connect(AC.destination); mus = AC.createGain(); mus.connect(mas); fxb = AC.createGain(); fxb.connect(mas); vol(); nbuf = AC.createBuffer(1, 22050, 22050); const d = nbuf.getChannelData(0); for (let i = 0; i < d.length; i++)d[i] = random() * 2 - 1 } catch { AC = null } }
 function tone(f0, f1, t, type, v, when = 0, to) { if (!AC || (to ? save.mv : save.sv) < .01) return; const o = AC.createOscillator(), g = AC.createGain(), n = AC.currentTime + when; o.type = type; o.frequency.setValueAtTime(f0, n); o.frequency.exponentialRampToValueAtTime(max(20, f1), n + t); g.gain.setValueAtTime(v, n); g.gain.exponentialRampToValueAtTime(.001, n + t); o.connect(g).connect(to || fxb); o.start(n); o.stop(n + t + .02) }
 function noise(t, f, v, when = 0, to, q = 1) { if (!AC || (to ? save.mv : save.sv) < .01) return; const s = AC.createBufferSource(), g = AC.createGain(), b = AC.createBiquadFilter(), n = AC.currentTime + when; s.buffer = nbuf; s.loop = true; b.type = 'bandpass'; b.frequency.value = f; b.Q.value = q; g.gain.setValueAtTime(v, n); g.gain.exponentialRampToValueAtTime(.001, n + t); s.connect(b).connect(g).connect(to || fxb); s.start(n, random() * .8); s.stop(n + t + .02) }
 const lim = {}, sf = (k, gap, fn) => { const n = performance.now(); if (n - (lim[k] || 0) < gap) return; lim[k] = n; fn() }, arp = (l, f, t, v) => l.forEach((s, i) => tone(f * 2 ** (s / 12), f * 2 ** (s / 12), .2, t, v, i * .065)); let gN = 0, gT = 0;
@@ -999,7 +1004,7 @@ const IC = {
 const NC = [['#c92f3e', '#fff0d0'], ['#23366e', '#f2b63c'], ['#2f8f8a', '#fff0d0'], ['#e08a1a', '#23366e']];
 Object.keys(NK).forEach((k, i) => { const [bg, fg] = NC[i % 4]; IC[k] = `<svg viewBox="0 0 48 48" shape-rendering="crispEdges"><rect width="48" height="48" fill="${bg}"/>${NK[k].g.map((r, y) => [...r].map((c, x) => c === '#' ? `<rect x="${6 + x * 4}" y="${6 + y * 4}" width="4.100" height="4.100" fill="${fg}"/>` : '').join('')).join('')}</svg>` });
 /* ═════════ OYUN ═════════ */
-const buzz = n => { if (save.vib) try { navigator.vibrate?.(n) } catch { } };
+const buzz = n => { if (save.vib) try { if (APP) APP.nativePromise('Haptics', 'impact', { style: n > 25 ? 'MEDIUM' : 'LIGHT' }).catch(() => { }); else navigator.vibrate?.(n) } catch { } };
 const G = { st: 'menu', t: 0, tl: 0, slow: 1 }, P = { x: 0, y: 0, z: 0, vx: 0, vy: 0, vz: 0, yaw: 0, cy: 0, hp: 100 };
 let st = {}, wp = {}, nk = {}, it = {}, bl = {}, foes = [], dead = [], shots = [], bul = [], gems = [], waves = [], puds = [], mets = [], bees = [], bolts = [], nums = [];
 let SRC = 'diger', dmgBy = {}; const ch = k => G.ch?.includes(k);
@@ -1197,7 +1202,7 @@ function objects(dt) {
     else if (o.k === 'davul') { if (!o.used && q < 2.4 && on) { o.used = 1; S.drum(); S.roar(); wave(o.x, o.z, 9, 0xc92f3e); toast('Meydan okuma!', 'İki kocayı devir, sandığı kap'); const d = { n: 2, o }; for (let j = 0; j < 2; j++) { const e = spawn(j ? 'testi' : 'boncuk', o.x + (j ? 7 : -7), o.z + 5, 1); e.drum = d; e.hp = e.max *= .8 } } }
     else if (o.k === 'tezgah') { if (q > 4) o.t = 0; if (q < 2.7 && on && !o.t && !o.used) { o.t = 1e9; o.of ||= roll3(); market(o) } }
     else if (o.k === 'kapi' && o.portal) { if (random() < dt * 26) puff(o.x + rnd(-1.4, 1.4), o.y + rnd(.2, 4.4), o.z + rnd(-.4, .4), rnd(-.6, .6), rnd(.6, 2.4), rnd(-.6, .6), .9, rnd(.16, .34), pick([0x5af0d0, 0xffffff, 0xffd35a]), .95); if (q < 1.7 && P.y - o.y < 5 && !(G.prize > 0)) return nextStage() }
-    else if (o.k === 'kapi') { if (!o.used && q < 3 && on && !G.boss) { o.c = (o.c || 0) + dt / 1.3; if (o.c >= 1) { o.used = 1; const e = G.boss = spawn(BOSS[G.map], o.x + sin(o.a) * 12, o.z + cos(o.a) * 12); e.at = 1.6; S.roar(); shake(.9); toast(e.o.boss, 'Kırmızı halkanın üstünden hopla'); $('boss').classList.remove('hide'); $('boss').firstElementChild.textContent = e.o.boss } } else if (!o.used) o.c = max(0, (o.c || 0) - dt) }
+    else if (o.k === 'kapi') { if (!o.used && q < 3 && on && !G.boss) { o.c = (o.c || 0) + dt / 1.3; if (o.c >= 1) { o.used = 1; const e = G.boss = spawn(BOSS[G.map], o.x + sin(o.a) * 12, o.z + cos(o.a) * 12); e.at = 1.6; S.roar(); shake(.9); toast(e.o.boss, 'Kırmızı halkanın üstünden hopla'); $('boss').classList.remove('hide'); $('boss').firstElementChild.textContent = L(e.o.boss) } } else if (!o.used) o.c = max(0, (o.c || 0) - dt) }
   }
 }
 function drink(i) { const p = POT[i]; bump('pot'); S.open(); toast(p[0], p[1]); burst(P.x, P.y + 1, P.z, 22, p[2], 7, .5, .7, 5); wave(P.x, P.z, 6, p[2]); if (i === 5) { for (const g of gems) g.m = .01 } else { G.pw[i] = p[3] * (1 + .5 * (it.kum || 0)); if (i === 3) for (const e of foes) if (!e.o.boss) e.fr = G.pw[3] } }

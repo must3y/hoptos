@@ -1,0 +1,50 @@
+# Hoptos iOS: Codemagic'in bulut Mac'inde derlenir, App Store Connect'e (TestFlight) yüklenir.
+# Derlemeler elle başlatılır (Start new build). Sürüm package.json "version" alanından gelir.
+# app_store_connect: Codemagic > Team integrations > Developer Portal'daki anahtarın adı.
+workflows:
+  ios-testflight:
+    name: 1 - Hoptos iOS (TestFlight)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: BorsaBaronuKey
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.must3y.hoptos
+      node: 22
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Oyunu hazırla
+        script: |
+          python3 build.py --www
+          npm ci --no-audit --no-fund
+      - name: iOS projesini oluştur
+        script: |
+          npx cap add ios
+          python3 tools/ios_ayar.py "$(node -p "require('./package.json').version")" "$BUILD_NUMBER"
+          npx cap sync ios
+      - name: İmzalama
+        script: xcode-project use-profiles
+      - name: Derle
+        script: xcode-project build-ipa --workspace ios/App/App.xcworkspace --scheme App
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false
+
+  magaza-sayfasi:
+    name: 2 - Mağaza sayfasını doldur
+    instance_type: mac_mini_m2
+    max_build_duration: 20
+    integrations:
+      app_store_connect: BorsaBaronuKey
+    scripts:
+      - name: Metinler ve ekran görüntüleri
+        script: |
+          python3 -m venv /tmp/v && /tmp/v/bin/pip install --quiet pyjwt cryptography requests pillow
+          /tmp/v/bin/python tools/magaza.py

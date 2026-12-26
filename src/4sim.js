@@ -1,5 +1,5 @@
 /* ═════════ OYUN ═════════ */
-const buzz = n => { if (save.vib) try { navigator.vibrate?.(n) } catch { } };
+const buzz = n => { if (save.vib) try { if (APP) APP.nativePromise('Haptics', 'impact', { style: n > 25 ? 'MEDIUM' : 'LIGHT' }).catch(() => { }); else navigator.vibrate?.(n) } catch { } };
 const G = { st: 'menu', t: 0, tl: 0, slow: 1 }, P = { x: 0, y: 0, z: 0, vx: 0, vy: 0, vz: 0, yaw: 0, cy: 0, hp: 100 };
 let st = {}, wp = {}, nk = {}, it = {}, bl = {}, foes = [], dead = [], shots = [], bul = [], gems = [], waves = [], puds = [], mets = [], bees = [], bolts = [], nums = [];
 let SRC = 'diger', dmgBy = {}; const ch = k => G.ch?.includes(k);
@@ -197,7 +197,7 @@ function objects(dt) {
     else if (o.k === 'davul') { if (!o.used && q < 2.4 && on) { o.used = 1; S.drum(); S.roar(); wave(o.x, o.z, 9, 0xc92f3e); toast('Meydan okuma!', 'İki kocayı devir, sandığı kap'); const d = { n: 2, o }; for (let j = 0; j < 2; j++) { const e = spawn(j ? 'testi' : 'boncuk', o.x + (j ? 7 : -7), o.z + 5, 1); e.drum = d; e.hp = e.max *= .8 } } }
     else if (o.k === 'tezgah') { if (q > 4) o.t = 0; if (q < 2.7 && on && !o.t && !o.used) { o.t = 1e9; o.of ||= roll3(); market(o) } }
     else if (o.k === 'kapi' && o.portal) { if (random() < dt * 26) puff(o.x + rnd(-1.4, 1.4), o.y + rnd(.2, 4.4), o.z + rnd(-.4, .4), rnd(-.6, .6), rnd(.6, 2.4), rnd(-.6, .6), .9, rnd(.16, .34), pick([0x5af0d0, 0xffffff, 0xffd35a]), .95); if (q < 1.7 && P.y - o.y < 5 && !(G.prize > 0)) return nextStage() }
-    else if (o.k === 'kapi') { if (!o.used && q < 3 && on && !G.boss) { o.c = (o.c || 0) + dt / 1.3; if (o.c >= 1) { o.used = 1; const e = G.boss = spawn(BOSS[G.map], o.x + sin(o.a) * 12, o.z + cos(o.a) * 12); e.at = 1.6; S.roar(); shake(.9); toast(e.o.boss, 'Kırmızı halkanın üstünden hopla'); $('boss').classList.remove('hide'); $('boss').firstElementChild.textContent = e.o.boss } } else if (!o.used) o.c = max(0, (o.c || 0) - dt) }
+    else if (o.k === 'kapi') { if (!o.used && q < 3 && on && !G.boss) { o.c = (o.c || 0) + dt / 1.3; if (o.c >= 1) { o.used = 1; const e = G.boss = spawn(BOSS[G.map], o.x + sin(o.a) * 12, o.z + cos(o.a) * 12); e.at = 1.6; S.roar(); shake(.9); toast(e.o.boss, 'Kırmızı halkanın üstünden hopla'); $('boss').classList.remove('hide'); $('boss').firstElementChild.textContent = L(e.o.boss) } } else if (!o.used) o.c = max(0, (o.c || 0) - dt) }
   }
 }
 function drink(i) { const p = POT[i]; bump('pot'); S.open(); toast(p[0], p[1]); burst(P.x, P.y + 1, P.z, 22, p[2], 7, .5, .7, 5); wave(P.x, P.z, 6, p[2]); if (i === 5) { for (const g of gems) g.m = .01 } else { G.pw[i] = p[3] * (1 + .5 * (it.kum || 0)); if (i === 3) for (const e of foes) if (!e.o.boss) e.fr = G.pw[3] } }

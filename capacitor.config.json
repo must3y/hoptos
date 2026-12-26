@@ -1,0 +1,12 @@
+{
+  "appId": "com.must3y.hoptos",
+  "appName": "Hoptos",
+  "webDir": "www",
+  "backgroundColor": "#4f9fe0",
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": false,
+    "backgroundColor": "#4f9fe0",
+    "preferredContentMode": "mobile"
+  }
+}

@@ -1,5 +1,9 @@
 __pycache__/
 *.png
+!icon.png
+!ios-assets/*.png
+node_modules/
+/ios/
 *.log
 .DS_Store
 www/

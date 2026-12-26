@@ -9,3 +9,7 @@
 - Oyun telefonda hep yan oynanır. Dik tutulan telefonda `#app.rot` alanı 90 derece döner, dokunuşlar `spot(e)` ile çevrilir. Ekran ölçüleri için vw/vh yerine cqw/cqh ve `@container` kullan. Mağaza paketinde yönü landscape kilitle.
 - Tur türleri: yolculuk (4 harita, `G.j`, `G.stage`) ve tek harita. Yolculuk kaydı `save.run`, her haritanın başında yazılır.
 - `main` dalı GitHub Pages ile yayınlanır.
+- iPhone paketi: Capacitor 7 + Codemagic (`codemagic.yaml`). `python3 build.py --www` uygulamaya girecek dosyaları hazırlar, `tools/ios_ayar.py` Xcode projesini ayarlar (yalnız iPhone, yalnız yan ekran). `ios/` klasörü depoya girmez. Sürüm `package.json` içindeki "version".
+- Mağaza: metinler `store/metin.json`, görüntüler `store/iphone69/<dil>/` (`tests/store.py` üretir), `tools/magaza.py` App Store sayfasını doldurur, incelemeye göndermez.
+- Oyun dışarıya hiç bağlanmaz; yazı tipleri `fonts/` içinde. Bağlantı, reklam ya da satın alma eklenirse önce `gizlilik.html` ve App Store gizlilik bilgileri güncellenir.
+- Depo herkese açık: anahtar, kimlik numarası ya da şifre ekleme.
