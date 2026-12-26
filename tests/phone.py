@@ -4,7 +4,7 @@ def f(pg):
     J=lambda s: pg.evaluate(s)
     J("HOP.headless=false;HOP.setLang('tr');HOP.save.q=0;HOP.quality(0)"); pg.wait_for_timeout(1500); print('donuk',J("[HOP.rot(),document.getElementById('app').clientWidth,document.getElementById('app').clientHeight,document.documentElement.scrollWidth]")); pg.screenshot(path='/tmp/ph0.png')
     c=lambda i: J(f"(()=>{{const b=document.getElementById('{i}').getBoundingClientRect();return [b.x+b.width/2,b.y+b.height/2]}})()")
-    pg.touchscreen.tap(*c('bgo')); pg.wait_for_timeout(500); pg.screenshot(path='/tmp/ph0b.png'); pg.touchscreen.tap(*c('bgo')); pg.wait_for_timeout(1200); print('sec',J("HOP.scr"),J("HOP.rot()")); pg.screenshot(path='/tmp/ph1.png'); pg.touchscreen.tap(*c('bplay')); pg.wait_for_timeout(5000); print('oyun',J("HOP.G.st"))
+    pg.touchscreen.tap(*c('bgo')); pg.wait_for_timeout(1200); print('sec',J("HOP.scr"),J("HOP.rot()")); pg.screenshot(path='/tmp/ph1.png'); pg.touchscreen.tap(*c('bplay')); pg.wait_for_timeout(5000); print('oyun',J("HOP.G.st"))
     cd=pg.context.new_cdp_session(pg); T=lambda t,p: cd.send('Input.dispatchTouchEvent',{'type':t,'touchPoints':[{'x':a,'y':b,'id':i} for a,b,i in p]})
     # oyunda sol alt = ekranda (90,120); oyunda yukari = ekranda saga
     T('touchStart',[(110,140,1)]); T('touchMove',[(165,140,1)]); pg.wait_for_timeout(500); print('yukari surukle -> ileri',J("[+HOP.inp.x.toFixed(2),+HOP.inp.y.toFixed(2)]")); T('touchMove',[(110,215,1)]); pg.wait_for_timeout(300); print('saga surukle -> sag',J("[+HOP.inp.x.toFixed(2),+HOP.inp.y.toFixed(2)]")); pg.screenshot(path='/tmp/ph2.png'); T('touchEnd',[])
