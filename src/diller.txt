@@ -424,3 +424,4 @@ Hazır olunca gir, sonraki harita açılır|Enter when ready to reach the next m
 Hazır olunca gir, turu zaferle bitir|Enter when ready to finish with a win|Geh hinein, um mit einem Sieg zu enden|Entra cuando quieras para terminar con victoria|Entre quando quiser para terminar com vitória
 İstediğin an geçide gir|Enter the portal whenever you like|Geh ins Portal, wann du willst|Entra en el portal cuando quieras|Entre no portal quando quiser
 Gecede {0} dayandın|You lasted {0} in the night|Du hast {0} in der Nacht überlebt|Aguantaste {0} en la noche|Você aguentou {0} na noite
+Patron kapısını bul ya da dayan|Find the boss gate or hold out|Finde das Bosstor oder halte durch|Busca la puerta del jefe o resiste|Ache o portão do chefe ou resista

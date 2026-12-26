@@ -20,7 +20,7 @@ for(let i=0;i<14;i++){P.inv=9;if(G.st=='lvl')BOT.card();F.step(1/60);F.draw(1/60
 def f(pg):
     J=pg.evaluate; J(open(os.path.join(os.path.dirname(__file__),'bot.js')).read()); J("HOP.headless=true;HOP.save.q=2;HOP.quality(2);for(const h of Object.keys(HOP.save.done))0")
     J("t=>{for(const k of t)HOP.save.done[k]=1}",[x+str(i) for x in 'twnsh' for i in range(1,15)])
-    pg.add_style_tag(content='''#soft,#tip,#fps,#ban,#toast,#vig{display:none!important}#cap{position:absolute;left:50%;bottom:16px;transform:translateX(-50%) rotate(-1.5deg);z-index:9;background:#c92f3e;color:#fff3dc;border:4px solid #2a1836;box-shadow:0 6px 0 #2a1836;padding:9px 20px 8px;font:400 26px/1.1 Bungee,sans-serif;text-transform:uppercase;white-space:nowrap}#cap.t{bottom:auto;top:16px}#cap.l{left:24px;transform:rotate(-1.5deg)}''')
+    pg.add_style_tag(content='''#soft,#tip,#fps,#ban,#toast,#vig{display:none!important}#cap{position:absolute;left:50%;bottom:16px;transform:translateX(-50%) rotate(-1.5deg);z-index:9;background:#c92f3e;color:#fff3dc;border:4px solid #2a1836;box-shadow:0 6px 0 #2a1836;padding:9px 20px 8px;font:400 26px/1.1 Bungee,sans-serif;text-transform:uppercase;white-space:nowrap}#cap.t{bottom:auto;top:16px}#cap.l{left:24px;transform:rotate(-1.5deg)}#cap.h{left:132px;bottom:20px;font-size:21px;transform:rotate(-1.5deg)}''')
     J("document.getElementById('app').append(Object.assign(document.createElement('div'),{id:'cap'}))")
     if size=='ipad13': pg.add_style_tag(content='#cap{font-size:40px;bottom:34px}#cap.t{top:34px}')
     def shot(n,pos=''):
@@ -34,7 +34,7 @@ def f(pg):
         if n==2: print(J(PLAY,[0,'tos',['boynuz','davul','fisek'],60,False,5])); shot(2)
         if n==3: print(J(PLAY,[2,'karabas',['ayna','davul','tuy'],25,True,9])); shot(3)
         if n==4: print(J(PLAY,[1,'pamuk',['yumak','korizi'],25,False,11])); J("()=>{for(let i=0;i<9000&&HOP.G.st!='lvl';i++){HOP.P.inv=9;if(i%7==0)BOT.think();HOP.step(1/60)}}"); shot(4)
-        if n==5: J("HOP.title();HOP.menu();for(let i=0;i<60;i++)HOP.draw(1/60)"); shot(5,'l')
+        if n==5: J("HOP.title();HOP.menu();for(let i=0;i<60;i++)HOP.draw(1/60)"); shot(5,'h')
         if n==6: print(J(PLAY,[3,'lokman',['buz','sahin','fisek'],50,False,21])); shot(6)
         print(size,n,round(time.time()-t),'sn',flush=True)
 w,h,d=SIZE[size]; ALL=langs
