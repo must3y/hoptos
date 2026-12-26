@@ -39,7 +39,12 @@ sub(APP / "App.xcodeproj" / "project.pbxproj", [
     (r"CURRENT_PROJECT_VERSION = [^;]*;", f"CURRENT_PROJECT_VERSION = {build};"),
     (r'TARGETED_DEVICE_FAMILY = "1,2";', "TARGETED_DEVICE_FAMILY = 1;"),
     (r"IPHONEOS_DEPLOYMENT_TARGET = [^;]*;", "IPHONEOS_DEPLOYMENT_TARGET = 16.0;"),
+    # Game Center izni
+    (r"(\n\s*)(INFOPLIST_FILE = App/Info.plist;)", r"\1CODE_SIGN_ENTITLEMENTS = App/App.entitlements;\1\2"),
 ])
+(APP / "App" / "App.entitlements").write_bytes(plistlib.dumps({"com.apple.developer.game-center": True}))
+# Pencere ve dünya sıralaması eklentisi (Game Center)
+shutil.copy(ROOT / "ios-assets" / "SceneDelegate.swift", APP / "App" / "SceneDelegate.swift")
 # Yeni Xcode iOS 15'in altını kabul etmiyor; Capacitor parçaları 14.0 ile geldiği için onlar da 16.0'a çekilir
 sub(APP / "Podfile", [
     (r"platform :ios, '[0-9.]*'", "platform :ios, '16.0'"),

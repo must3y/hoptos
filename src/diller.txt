@@ -425,3 +425,13 @@ Hazır olunca gir, turu zaferle bitir|Enter when ready to finish with a win|Geh 
 İstediğin an geçide gir|Enter the portal whenever you like|Geh ins Portal, wann du willst|Entra en el portal cuando quieras|Entre no portal quando quiser
 Gecede {0} dayandın|You lasted {0} in the night|Du hast {0} in der Nacht überlebt|Aguantaste {0} en la noche|Você aguentou {0} na noite
 Patron kapısını bul ya da dayan|Find the boss gate or hold out|Finde das Bosstor oder halte durch|Busca la puerta del jefe o resiste|Ache o portão do chefe ou resista
+Dünya sıralaması|World ranking|Weltrangliste|Clasificación mundial|Ranking mundial
+{0} oyuncu|{0} players|{0} Spieler|{0} jugadores|{0} jogadores
+Yükleniyor…|Loading…|Lädt …|Cargando…|Carregando…
+Sıralamaya şu an ulaşılamıyor|The ranking can't be reached right now|Die Rangliste ist gerade nicht erreichbar|La clasificación no está disponible ahora|O ranking não está disponível agora
+Henüz puan yok, ilk sen ol|No scores yet, be the first|Noch keine Punkte, sei der Erste|Aún no hay puntos, sé el primero|Ainda não há pontos, seja o primeiro
+Game Center ile bağlan, dünyada kaçıncı olduğunu gör|Connect with Game Center to see your place in the world|Verbinde dich mit Game Center und sieh deinen Platz in der Welt|Conéctate con Game Center y mira tu puesto en el mundo|Conecte-se ao Game Center e veja sua posição no mundo
+Bağlan|Connect|Verbinden|Conectar|Conectar
+Tüm zamanlar|All time|Insgesamt|Histórico|Geral
+Bu hafta|This week|Diese Woche|Esta semana|Esta semana
+Yolculuk ve harita turlarındaki en iyi puan|Best score from journeys and map runs|Beste Punktzahl aus Reisen und Kartenläufen|Mejor puntuación en viajes y mapas|Melhor pontuação em jornadas e mapas
