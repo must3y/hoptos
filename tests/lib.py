@@ -6,7 +6,7 @@ def go(fn,w=390,h=844,scale=1):
     try:
         with sync_playwright() as p:
             b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox'])
-            c=b.new_context(viewport={'width':w,'height':h},device_scale_factor=scale,has_touch=True)
+            c=b.new_context(viewport={'width':w,'height':h},device_scale_factor=scale,has_touch=True,is_mobile=bool(os.environ.get('HOPTOS_PHONE')))
             pg=c.new_page(); pg.on('console',lambda m:m.type in('error','warning') and 'GPU stall' not in m.text and print('LOG',m.text[:400])); pg.on('pageerror',lambda e:print('ERR',str(e)[:600]))
             import base64
             F=os.environ.get('HOPTOS_FONTS','')

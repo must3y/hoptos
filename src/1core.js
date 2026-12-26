@@ -9,7 +9,7 @@ const angd = (a, b) => { let d = (b - a) % TAU; if (d > PI) d -= TAU; if (d < -P
 
 /* ── Kayıt ── */
 const KEY = 'hoptos1';
-const save = Object.assign({ akce: 0, up: {}, done: {}, stat: {}, hero: 'tos', map: 0, dif: 0, wins: {}, best: 0, mv: .7, sv: .8, vib: true, cs: 1, chal: '', cw: {}, dd: '', db: {}, off: {}, seen: {}, fk: {}, skin: {}, own: {}, lang: '', q: -1, tut: 0 }, (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {} } catch { return {} } })());
+const save = Object.assign({ akce: 0, up: {}, done: {}, stat: {}, hero: 'tos', map: 0, dif: 0, wins: {}, best: 0, mv: .7, sv: .8, vib: true, cs: 1, chal: '', mode: 'yol', cw: {}, dd: '', db: {}, off: {}, seen: {}, fk: {}, skin: {}, own: {}, lang: '', q: -1, tut: 0 }, (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {} } catch { return {} } })());
 if (save.mute !== undefined) { if (save.mute) save.mv = save.sv = 0; delete save.mute }
 const store = () => { try { localStorage.setItem(KEY, JSON.stringify(save)) } catch { } };
 

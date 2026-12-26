@@ -374,9 +374,9 @@ Sv|Lv|Lv|Nv|Nv
 Süper silah|Super weapon|Superwaffe|Superarma|Superarma
 Sınav yok|No trial|Keine Prüfung|Sin prueba|Sem provação
 Sınav: yok|Trial: none|Prüfung: keine|Prueba: no|Provação: não
-Tam ekran, yan|Full screen, sideways|Vollbild quer|Pantalla completa|Tela cheia
+Tam ekran|Full screen|Vollbild|Pantalla completa|Tela cheia
 Tekrar oyna|Play again|Nochmal|Jugar otra vez|Jogar de novo
-Telefonunu yan çevir|Turn your phone sideways|Dreh dein Handy quer|Gira el teléfono|Vire o celular de lado
+Bu tarayıcıda yok|Not available in this browser|In diesem Browser nicht möglich|No disponible en este navegador|Indisponível neste navegador
 Titreşim|Vibration|Vibration|Vibración|Vibração
 Tos!|Toss!|Wumms!|¡Topetazo!|Marrada!
 Turun kuralını değiştirir, ödülü artırır|Changes the rules, raises the reward|Ändert die Regeln, erhöht die Belohnung|Cambia las reglas y sube el premio|Muda as regras e aumenta o prêmio
@@ -407,4 +407,13 @@ Günün turu tamam|Daily run complete|Tagesrunde geschafft|Partida diaria supera
 sn|s|s|s|s
 Hızı göster (FPS)|Show FPS|FPS anzeigen|Mostrar FPS|Mostrar FPS
 Tarayıcın ekran kartını kullanmıyor, oyun bu yüzden kasar. Tarayıcı ayarlarından donanım hızlandırmayı aç.|Your browser is not using the graphics card, so the game will stutter. Turn on hardware acceleration in your browser settings.|Dein Browser nutzt die Grafikkarte nicht, daher ruckelt das Spiel. Schalte die Hardwarebeschleunigung in den Browsereinstellungen ein.|Tu navegador no usa la tarjeta gráfica y el juego irá a tirones. Activa la aceleración por hardware en los ajustes del navegador.|Seu navegador não usa a placa de vídeo, por isso o jogo trava. Ative a aceleração de hardware nas configurações do navegador.
+Yolculuk|Journey|Reise|Viaje|Jornada
+Tek harita|Single map|Eine Karte|Un mapa|Um mapa
+Harita {0}/{1}|Map {0}/{1}|Karte {0}/{1}|Mapa {0}/{1}|Mapa {0}/{1}
+Yolculuk tamam!|Journey complete!|Reise geschafft!|¡Viaje completado!|Jornada completa!
+Patron ödülü|Boss reward|Bossbelohnung|Premio del jefe|Prêmio do chefe
+Geçit|Portal|Portal|Portal|Portal
+Önce {0} zorlukta yolculuğu bitir|Finish the journey on {0} first|Schließe zuerst die Reise auf {0} ab|Completa antes el viaje en {0}|Complete antes a jornada no {0}
+Yolculukta 3. haritaya ulaş|Reach map 3 on a journey|Erreiche Karte 3 auf einer Reise|Llega al mapa 3 en un viaje|Chegue ao mapa 3 em uma jornada
+Yolculuğu bitir|Finish the journey|Schließe die Reise ab|Completa el viaje|Complete a jornada
 Hazırlanıyor…|Loading…|Lädt…|Cargando…|Carregando…

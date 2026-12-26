@@ -1,0 +1,18 @@
+{
+  "name": "Hoptos",
+  "short_name": "Hoptos",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#4f9fe0",
+  "theme_color": "#4f9fe0",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

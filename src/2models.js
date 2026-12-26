@@ -165,3 +165,5 @@ function mkHero(id) {
 }
 const rigs = {}, HUES = [0, .42, .7]; function rigOf(id) { const k = save.skin?.[id] || 0, n = id + k; if (!rigs[n]) { HUE = HUES[k]; rigs[n] = mkHero(id); HUE = 0 } return rigs[n] }
 function setHero(id) { if (rig && rig.root.parent === heroG) heroG.remove(rig.root); rig = rigOf(id); heroG.add(rig.root) }
+/* Geçit: kapının içinde dönen ışık */
+const portalM = new T.Mesh(new T.PlaneGeometry(3.2, 4.9), new T.ShaderMaterial({ side: T.DoubleSide, transparent: true, depthWrite: false, uniforms: { uT: U.uT, uN: { value: noiseTex } }, vertexShader: `varying vec2 v;void main(){v=uv*2.-1.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`, fragmentShader: `varying vec2 v;uniform float uT;uniform sampler2D uN;void main(){float r=length(v*vec2(1.,1.05)),a=atan(v.y,v.x);float n=texture2D(uN,vec2(a*.159*2.+r*.55-uT*.13,r*.35-uT*.21)).r;float s=smoothstep(.44,.5,n+(.5-r)*.12);vec3 c=mix(vec3(.05,.42,.62),vec3(.16,.88,.78),s);c=mix(c,vec3(1.,.97,.8),smoothstep(.62,.66,n+(.45-r)*.3));gl_FragColor=vec4(c,.94);\n#include <colorspace_fragment>\n}` })); portalM.visible = false; portalM.renderOrder = 2; scene.add(portalM);

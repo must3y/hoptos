@@ -6,5 +6,6 @@
 - Metinler Türkçe yazılır ve `L('...')` ile gösterilir. Yeni metin için `src/diller.txt` dosyasına satır ekle: TR|EN|DE|ES|PT.
 - İçerik global olsun: Türkiye'ye özel ad kullanma.
 - Kayıt anahtarı `hoptos1` (localStorage). Eski kayıtlar açılmaya devam etmeli.
-- Dikey ve yatay ekranı, dokunmatik kontrolü birlikte koru.
+- Oyun telefonda hep yan oynanır. Dik tutulan telefonda `#app.rot` alanı 90 derece döner, dokunuşlar `spot(e)` ile çevrilir. Ekran ölçüleri için vw/vh yerine cqw/cqh ve `@container` kullan. Mağaza paketinde yönü landscape kilitle.
+- Tur türleri: yolculuk (4 harita, `G.j`, `G.stage`) ve tek harita. Yolculuk kaydı `save.run`, her haritanın başında yazılır.
 - `main` dalı GitHub Pages ile yayınlanır.

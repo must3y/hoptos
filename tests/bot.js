@@ -6,7 +6,7 @@ think(){let mx=0,mz=0,n=0,cx=0,cz=0;const add=(dx,dz,w)=>{const l=H(dx,dz)||1;mx
  let best=null,bs=0;for(const g of F.gems){const q=H(g.x-P.x,g.z-P.z);if(q<13){const s=(g.k=='can2'?(P.hp<60?30:0):g.v)/(q+2);if(s>bs){bs=s;best=g}}}
  if(best)add(best.x-P.x,best.z-P.z,.9);
  const goal=F.things.filter(o=>!o.used&&(o.k=='dilek'||o.k=='kupcuk'||(o.k=='sandik'&&(o.free||G.gold>=10+G.chests*7+G.chests**1.7*1.4))||(o.k=='kapi'&&G.t>this.gate))).map(o=>[H(o.x-P.x,o.z-P.z)*(o.k=='kapi'?.05:1),o]).sort((a,b)=>a[0]-b[0])[0];
- if(goal&&!G.boss){const o=goal[1],q=H(o.x-P.x,o.z-P.z);if((o.k=='dilek'||o.k=='kapi')&&q<2){mx*=.6;mz*=.6}else add(o.x-P.x,o.z-P.z,.8)}
+ if(G.gate){const o=G.gate;add(o.x-P.x,o.z-P.z,2.2)}else if(goal&&!G.boss){const o=goal[1],q=H(o.x-P.x,o.z-P.z);if((o.k=='dilek'||o.k=='kapi')&&q<2){mx*=.6;mz*=.6}else add(o.x-P.x,o.z-P.z,.8)}
  if(this.wt-->0){mx=Math.sin(this.wa)*2;mz=Math.cos(this.wa)*2}else if(H(P.x-this.px,P.z-this.pz)<.25&&H(mx,mz)>.4){this.st++;if(this.st>3){this.wa=Math.random()*6.28;this.wt=7;this.st=0;F.hop()}}else this.st=0;this.px=P.x;this.pz=P.z;
  for(const w of F.waves)if(w.h&&!w.done){const q=H(P.x-w.x,P.z-w.z)-w.r;if(q>0&&q<w.sp*.2)F.hop()}
  if(n>=3){F.ram()}else if(n>=1&&Math.random()<.05)F.ram();if(Math.random()<.05)F.hop();
