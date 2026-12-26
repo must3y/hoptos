@@ -24,3 +24,5 @@
 - Dünya sıralaması: Apple Game Center, yalnız iPhone uygulamasında (`APP` varsa). Tablo kimliği `com.must3y.hoptos.puan`. Yerel kod `ios-assets/SceneDelegate.swift` (`HoptosScores` eklentisi), arayüz `5ui.js` içinde `SIRA`, `gcGo`, `gcList`. Oyuncu adları `esc()` ile yazılır. İzin `App.entitlements`; kimlik izinleri değişirse Apple'da imza profili yenilenmeli; derleme güncelini `tools/profil.py` ile kendisi alır.
 - Sıralama dışında oyun dışarıya bağlanmaz; yazı tipleri `fonts/` içinde. Bağlantı, reklam ya da satın alma eklenirse önce `gizlilik.html` ve App Store gizlilik bilgileri güncellenir.
 - Depo herkese açık: anahtar, kimlik numarası ya da şifre ekleme.
+- `surum-1.0` dalı Apple'a gönderilen 1.0.0 koduna sabit (build 9). Ret gelirse düzeltme o daldan derlenir; yeni özellikler `main` dalında 1.1 için birikir.
+- Silah dengesi: `python3 tests/silah.py 4` her silahı tek başına ölçer (1. seviye, 6. seviye, süper, Zor, patron). Hedef: Zor'da süper silahlar 900 ve üstü. Silah değerine dokununca çalıştır.
