@@ -44,9 +44,10 @@ sub(APP / "App.xcodeproj" / "project.pbxproj", [
 sub(APP / "Podfile", [
     (r"platform :ios, '[0-9.]*'", "platform :ios, '16.0'"),
     (r"( *)assertDeploymentTarget\(installer\)\n", r"""\1assertDeploymentTarget(installer)
-\1(installer.pods_project.targets + [installer.pods_project]).each do |t|
+\1installer.pods_project.targets.each do |t|
 \1  t.build_configurations.each { |c| c.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.0' }
 \1end
+\1installer.pods_project.build_configurations.each { |c| c.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.0' }
 """),
 ])
 
