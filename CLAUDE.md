@@ -1,0 +1,10 @@
+# Hoptos: çalışma notları
+
+- Özgün bir oyun: ad, karakterler, haritalar, görünüm ve müzik bu projeye ait. Başka oyunların adını, karakterini, görselini ya da müziğini ekleme.
+- Kaynak `src/` içinde. `index.html` build çıktısıdır, elle düzenleme. Her değişiklikten sonra `python3 build.py`, ikisini birlikte commit et.
+- Parçalar aynı modülde sırayla birleşir: 0head (HTML/CSS), 1core (motor, haritalar), 1lang (dil), 2models (modeller), 3data (ses, silah, eşya, görev), 4sim (oyun), 5ui (arayüz, çizim).
+- Metinler Türkçe yazılır ve `L('...')` ile gösterilir. Yeni metin için `src/diller.txt` dosyasına satır ekle: TR|EN|DE|ES|PT.
+- İçerik global olsun: Türkiye'ye özel ad kullanma.
+- Kayıt anahtarı `hoptos1` (localStorage). Eski kayıtlar açılmaya devam etmeli.
+- Dikey ve yatay ekranı, dokunmatik kontrolü birlikte koru.
+- `main` dalı GitHub Pages ile yayınlanır.

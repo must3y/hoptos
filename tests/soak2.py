@@ -1,7 +1,7 @@
 from lib import go
 import sys
 def f(pg):
-    pg.evaluate(open('t/bot.js').read()); src=open('t/soak.py').read(); a=src.index("window.CHK"); pg.evaluate("()=>{const F=HOP,G=F.G,P=F.P;"+src[a:src.index("return b}}''')",a)]+"return b}}"); pg.evaluate('HOP.headless=true')
+    pg.evaluate(open('tests/bot.js').read()); src=open('tests/soak.py').read(); a=src.index("window.CHK"); pg.evaluate("()=>{const F=HOP,G=F.G,P=F.P;"+src[a:src.index("return b}}''')",a)]+"return b}}"); pg.evaluate('HOP.headless=true')
     pg.evaluate("t=>{for(const k of t)HOP.save.done[k]=1}",[x+str(i) for x in 'twnsh' for i in range(1,15)])
     H=['tos','karabas','pamuk','lokman','tosba','oter','horguc','bal']; C=['','dev','hizli','cam','tek','yayli','fakir','gece','sel']; n=0
     for i in range(int(sys.argv[1]),int(sys.argv[2])):
