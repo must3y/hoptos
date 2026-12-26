@@ -15,6 +15,8 @@
 - Başlangıç zorluğu: `warm()` ilk haritada sürüyü yavaş büyütür. `tests/basla.py 1 8` acemi oyuncuyu taklit eder; hedef 3 dakikadan önce ölmemesi.
 - Harita sınırı: `edge(x,z)` ve `hem()`; kayalık duvar 0.835'te başlar, kamera da duvarın arkasına geçmez. Büyük değişiklikten sonra `tests/denetim.py 0 4` (bozukluk arar) ve `tests/zorluk.py 0 4 1` (harita harita zorluk) çalıştır; aynı anda koşmak için `PORT=8201` ver.
 - Her ekranın `.top` şeridinde sabit geri tuşu (`.gb`) var, yeni ekran eklersen onu da ekle (`tests/geri.py`).
+- Apple 5.6 dersi: uygulama paketinde test aracı, uzaktan ayar, ekranda görünmeyen özellik olmamalı. `build.py` içindeki `app_page()` web'e ve teste ait parçaları (`window.HOP`, tam ekran, tarayıcı uyarısı) çıkarır, kalırsa derlemeyi durdurur. Yeni özellik eklenince `store/inceleme-notu.txt` da güncellenir.
+- Gizlilik ve destek bağlantısı Ayarlar'da olmalı (Apple 5.1.1).
 - `main` dalı GitHub Pages ile yayınlanır.
 - iPhone paketi: Capacitor 8 + Codemagic (`codemagic.yaml`). `python3 build.py --www` uygulamaya girecek dosyaları hazırlar, `tools/ios_ayar.py` Xcode projesini ayarlar (yalnız iPhone, yalnız yan ekran). `ios/` klasörü depoya girmez. Sürüm `package.json` içindeki "version".
 - Capacitor 8.5'in altına inme: Xcode 27 ile derlenen uygulama UIScene olmadan iOS 27'de açılışta kapanır. En düşük iOS sürümü 16.0, `tools/ios_ayar.py` tüm parçalara uygular.

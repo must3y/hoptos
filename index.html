@@ -133,6 +133,7 @@ h1{margin:0;font:400 clamp(58px,17.500cqw,120px)/.9 var(--big);color:var(--cream
 #leg{display:grid;grid-template-columns:repeat(4,auto);justify-content:center;gap:6px 14px;color:#fff;font-weight:700;font-size:14px;line-height:1.1}#leg span{display:flex;gap:5px;align-items:center}#leg svg{width:24px;height:24px;flex:none}
 @container (max-width:480px){#leg{grid-template-columns:repeat(3,auto)}}
 @container (orientation:landscape) and (max-height:560px){#title{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;padding:0 16px 18px 0;background:linear-gradient(90deg,transparent 50%,rgba(42,24,54,.6))}#title .col{align-self:end;padding:0;grid-column:2;grid-row:1}#rank{align-self:start;grid-column:2;grid-row:1;width:100%;margin-top:12px}#logo{grid-column:1;grid-row:1}#logo{align-self:start;margin-top:20px}#logo h1{font-size:min(13cqw,96px)}#logo .kil{width:80%}#bgo{min-height:64px}#menu{padding:0 14px 8px 0}#mhd{grid-column:1/3;align-self:start;padding:6px 12px;width:calc(100% + 14px)}#setb{grid-template-columns:1fr 1fr;gap:8px 24px;width:min(100%,720px)}.sl:nth-child(2){border:0;padding:0}.sl{align-content:start}#mhd h2{text-align:left}#menu .col{grid-column:2}#mnav{grid-column:1;grid-row:2;align-self:end;justify-self:start;grid-template-columns:1fr;width:112px;margin:0 0 6px 12px;gap:6px}#mnav .btn{min-height:42px}#menu .col{grid-row:2}.mp button{min-height:40px;font-size:13px;padding:3px}.mp em{left:0;top:0;min-width:15px;font-size:11px;line-height:13px;border-width:0 2px 2px 0}#hst{padding:4px 10px}#hst p{font-size:13px;line-height:1.15}#hst p svg{width:24px;height:24px}#menu .col{gap:6px}#hs>button{height:42px}#hn{font-size:22px}#hd{font-size:13px;margin-top:0}#menu .seg button{min-height:36px}#menu .btn.sm{min-height:36px}#menu .btn.r{min-height:44px;font-size:22px}#big h2{padding-right:64px}#big{display:grid;grid-template-columns:auto minmax(0,1fr);justify-items:start;align-items:center;gap:6px 18px;padding:10px 14px}#big h2{align-self:end}#bmw{grid-row:1/5;width:calc(100cqh - 28px)}#leg{grid-template-columns:repeat(2,auto)}#big .sub{margin:0;text-align:left}#big .col{align-self:start}}
+@container (orientation:landscape) and (max-height:350px){#mhd{padding:3px 12px!important}.sq{width:42px;height:40px}#hst{display:none}#mnav{gap:4px!important}#mnav .btn{min-height:36px!important}#hs>button{height:36px!important}}
 .t4 .btn{font-size:14px;padding-inline:2px}.btn.sm{min-height:44px;font-size:15px;padding-block:5px}
 @container (max-width:480px) and (orientation:portrait){.t4{grid-auto-flow:row;grid-template-columns:1fr 1fr}.t4 .btn{font-size:17px;min-height:46px}#bday{min-height:46px}}
 .dm{display:grid;grid-template-columns:minmax(0,8.5em) 1fr 3.4em;gap:9px;align-items:center;font-size:14px;line-height:1.15}.dm u{height:12px;background:#dccfb8;display:block}.dm i{display:block;height:100%;background:var(--teal)}.dm b{text-align:right;font-weight:900}.dm+.dm{margin-top:0}#edm:empty{display:none}.ln b{text-align:right}
@@ -161,7 +162,7 @@ h1{margin:0;font:400 clamp(58px,17.500cqw,120px)/.9 var(--big);color:var(--cream
 <div id="load" class="scr" style="background:#4f9fe0;color:#fff;font:400 24px/1 var(--big)">Hazırlanıyor…</div>
 </div>
 <script>
-/* Oyun açılamazsa sessiz kalmasın: sebebi yükleme ekranına yaz (eski tarayıcılar için sade kod) */
+/* Oyun açılamazsa sessiz kalmasın: sebebi yükleme ekranına yaz (sade kod) */
 (function () {
   var M = {
     tr: ['Oyun açılamadı', 'Tarayıcın 3D görüntüyü desteklemiyor ya da kapalı. Başka bir tarayıcıyla (Chrome, Safari) dene.', 'Tarayıcın eski olabilir. Güncelle ya da başka bir tarayıcıyla dene.', 'Yavaş yükleniyor, bağlantını kontrol et.', 'Tekrar dene'],
@@ -183,7 +184,7 @@ h1{margin:0;font:400 clamp(58px,17.500cqw,120px)/.9 var(--big);color:var(--cream
 })();
 </script>
 <script type="module">
-// Üç boyut kütüphanesi: önce yandaki dosya, olmazsa CDN
+// Üç boyut kütüphanesi: yandaki dosya
 const T = await import('./three.module.min.js');
 const $ = i => document.getElementById(i), V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z);
 const { sin, cos, PI, min, max, abs, floor, round, random, sqrt, hypot, atan2 } = Math, TAU = PI * 2;
@@ -194,7 +195,7 @@ const angd = (a, b) => { let d = (b - a) % TAU; if (d > PI) d -= TAU; if (d < -P
 
 /* ── Kayıt ── */
 const KEY = 'hoptos1';
-/* Mağaza uygulamasında kayıt telefonun kalıcı deposuna da yazılır; tarayıcı deposu silinirse oradan döner */
+/* Mağaza uygulamasında kayıt telefonun kalıcı deposuna da yazılır; ilk depo silinirse oradan döner */
 const APP = window.Capacitor?.isNativePlatform?.() ? window.Capacitor : null;
 if (APP) try { if (!localStorage.getItem(KEY)) { const r = await Promise.race([APP.nativePromise('Preferences', 'get', { key: KEY }), new Promise(f => setTimeout(f, 1500))]); if (r?.value) localStorage.setItem(KEY, r.value) } } catch { }
 let keepT = 0; const keepSave = () => { clearTimeout(keepT); keepT = 0; APP.nativePromise('Preferences', 'set', { key: KEY, value: JSON.stringify(save) }).catch(() => { }) };
@@ -788,7 +789,10 @@ const TXT = [
 ["Zirve senin!", "The summit is yours!", "Der Gipfel gehört dir!", "¡La cumbre es tuya!", "O cume é seu!"],
 ["Şimdi son gece: dayanabildiğin kadar dayan", "Now the last night: hold out as long as you can", "Jetzt die letzte Nacht: halte so lange durch, wie du kannst", "Ahora la última noche: aguanta todo lo que puedas", "Agora a última noite: aguente o quanto puder"],
 ["Dayanabildiğin kadar dayan", "Hold out as long as you can", "Halte so lange durch, wie du kannst", "Aguanta todo lo que puedas", "Aguente o quanto puder"],
-["Üç haritayı geçince dev patron burada bekler", "Clear three maps and the giant boss waits here", "Schaffe drei Karten, dann wartet hier der Riesenboss", "Supera tres mapas y el jefe gigante te espera aquí", "Passe por três mapas e o chefe gigante espera aqui"]
+["Üç haritayı geçince dev patron burada bekler", "Clear three maps and the giant boss waits here", "Schaffe drei Karten, dann wartet hier der Riesenboss", "Supera tres mapas y el jefe gigante te espera aquí", "Passe por três mapas e o chefe gigante espera aqui"],
+["Bilgi", "About", "Info", "Información", "Informações"],
+["Gizlilik politikası", "Privacy policy", "Datenschutz", "Política de privacidad", "Política de privacidade"],
+["Destek", "Support", "Hilfe", "Ayuda", "Suporte"]
 ];
 /* ═════════ MODELLER ═════════ */
 const INK = 0x241a3a, WH = 0xfffaf0;
@@ -1380,9 +1384,9 @@ $('btask').onclick = () => list('task'); $('bshop').onclick = () => list('shop')
 $('bback').onclick = () => { S.pop(); if (from === 'menu') { show('menu'); menuUI() } else title() }; $('bmenu').onclick = title;
 /* ayarlar: girişten ve moladan açılır */
 let setFrom = 'title'; const SL = [['mv', 'Müzik', 0, 1], ['sv', 'Efekt sesleri', 0, 1], ['cs', 'Bakış hızı', .4, 2]];
-function settings() { if (scr !== 'set') setFrom = scr; const pc = ([k, , a, b]) => round((save[k] - a) / (b - a) * 100); $('setb').innerHTML = SL.map(q => `<div class="sl"><b>${L(q[1])}</b><em id="e_${q[0]}">${pc(q) ? pc(q) + '%' : L(q[0] === 'cs' ? 'Yavaş' : 'Kapalı')}</em><input type="range" id="s_${q[0]}" min="0" max="100" value="${pc(q)}" style="--v:${pc(q)}%" aria-label="${q[1]}"></div>`).join('') + (APP ? '' : `<div class="sl"><b>${L('Tam ekran')}</b><button data-a="wide">${document.fullscreenElement ? L('Çık') : L('Aç')}</button></div>`) + `<div class="sl"><b>${L('Titreşim')}</b><button data-a="vib" class="${save.vib ? '' : 'off'}">${L(save.vib ? 'Açık' : 'Kapalı')}</button></div><div class="sl"><b>${L('Görüntü kalitesi')}</b><button data-a="q">${L(['Oto', 'Düşük', 'Orta', 'Yüksek'][save.q + 1])}</button></div><div class="sl"><b>${L('Hızı göster (FPS)')}</b><button data-a="fps" class="${save.fps ? '' : 'off'}">${L(save.fps ? 'Açık' : 'Kapalı')}</button></div><div class="sl lgs"><b>${L('Dil')}</b><em></em><div class="row seg">${LANGS.map(([k, n]) => `<button data-lg="${k}" class="${k === LG ? 'on' : ''}">${n}</button>`).join('')}</div></div>`; show('set') }
+function settings() { if (scr !== 'set') setFrom = scr; const pc = ([k, , a, b]) => round((save[k] - a) / (b - a) * 100); $('setb').innerHTML = SL.map(q => `<div class="sl"><b>${L(q[1])}</b><em id="e_${q[0]}">${pc(q) ? pc(q) + '%' : L(q[0] === 'cs' ? 'Yavaş' : 'Kapalı')}</em><input type="range" id="s_${q[0]}" min="0" max="100" value="${pc(q)}" style="--v:${pc(q)}%" aria-label="${q[1]}"></div>`).join('') + (APP ? '' : `<div class="sl"><b>${L('Tam ekran')}</b><button data-a="wide">${document.fullscreenElement ? L('Çık') : L('Aç')}</button></div>`) + `<div class="sl"><b>${L('Titreşim')}</b><button data-a="vib" class="${save.vib ? '' : 'off'}">${L(save.vib ? 'Açık' : 'Kapalı')}</button></div><div class="sl"><b>${L('Görüntü kalitesi')}</b><button data-a="q">${L(['Oto', 'Düşük', 'Orta', 'Yüksek'][save.q + 1])}</button></div><div class="sl"><b>${L('Hızı göster (FPS)')}</b><button data-a="fps" class="${save.fps ? '' : 'off'}">${L(save.fps ? 'Açık' : 'Kapalı')}</button></div><div class="sl lgs"><b>${L('Dil')}</b><em></em><div class="row seg">${LANGS.map(([k, n]) => `<button data-lg="${k}" class="${k === LG ? 'on' : ''}">${n}</button>`).join('')}</div></div><div class="sl lgs"><b>${L('Bilgi')}</b><em></em><div class="row seg"><button data-u="gizlilik">${L('Gizlilik politikası')}</button><button data-u="destek">${L('Destek')}</button></div></div>`; show('set') }
 $('setb').oninput = e => { const q = SL.find(a => 's_' + a[0] === e.target.id); if (!q) return; const v = +e.target.value; save[q[0]] = q[2] + v / 100 * (q[3] - q[2]); e.target.style.setProperty('--v', v + '%'); $('e_' + q[0]).textContent = v ? v + '%' : L(q[0] === 'cs' ? 'Yavaş' : 'Kapalı'); audio(); vol(); if (q[0] === 'sv') S.coin(); store() };
-$('setb').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.lg) { save.lang = b.dataset.lg; store(); setLang(save.lang); S.pop(); return settings() } if (b.dataset.a === 'wide') { wide().then(ok => { if (ok) settings(); else b.outerHTML = `<em>${L('Bu tarayıcıda yok')}</em>` }); return } if (b.dataset.a === 'fps') { save.fps = !save.fps; $('fps').classList.toggle('hide', !save.fps) } else if (b.dataset.a === 'vib') { save.vib = !save.vib; buzz(40) } else { save.q = save.q >= 2 ? -1 : save.q + 1; rs = 1; TQ.top = 1; TQ.lock = 0; quality(save.q < 0 ? auto0 : save.q) } S.pop(); store(); settings() };
+$('setb').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.u) { S.pop(); window.open(`https://must3y.github.io/hoptos/${b.dataset.u}.html#${LG}`, '_blank'); return } if (b.dataset.lg) { save.lang = b.dataset.lg; store(); setLang(save.lang); S.pop(); return settings() } if (b.dataset.a === 'wide') { wide().then(ok => { if (ok) settings(); else b.outerHTML = `<em>${L('Bu tarayıcıda yok')}</em>` }); return } if (b.dataset.a === 'fps') { save.fps = !save.fps; $('fps').classList.toggle('hide', !save.fps) } else if (b.dataset.a === 'vib') { save.vib = !save.vib; buzz(40) } else { save.q = save.q >= 2 ? -1 : save.q + 1; rs = 1; TQ.top = 1; TQ.lock = 0; quality(save.q < 0 ? auto0 : save.q) } S.pop(); store(); settings() };
 $('bset').onclick = $('bset2').onclick = $('bset3').onclick = settings; $('bsok').onclick = () => { S.pop(); show(setFrom); if (setFrom === 'menu') menuUI() };
 
 /* sol üstteki geri tuşu: her ekranda alttaki düğmenin yaptığını yapar */

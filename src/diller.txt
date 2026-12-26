@@ -444,3 +444,6 @@ Zirve senin!|The summit is yours!|Der Gipfel gehört dir!|¡La cumbre es tuya!|O
 Şimdi son gece: dayanabildiğin kadar dayan|Now the last night: hold out as long as you can|Jetzt die letzte Nacht: halte so lange durch, wie du kannst|Ahora la última noche: aguanta todo lo que puedas|Agora a última noite: aguente o quanto puder
 Dayanabildiğin kadar dayan|Hold out as long as you can|Halte so lange durch, wie du kannst|Aguanta todo lo que puedas|Aguente o quanto puder
 Üç haritayı geçince dev patron burada bekler|Clear three maps and the giant boss waits here|Schaffe drei Karten, dann wartet hier der Riesenboss|Supera tres mapas y el jefe gigante te espera aquí|Passe por três mapas e o chefe gigante espera aqui
+Bilgi|About|Info|Información|Informações
+Gizlilik politikası|Privacy policy|Datenschutz|Política de privacidad|Política de privacidade
+Destek|Support|Hilfe|Ayuda|Suporte

@@ -1,0 +1,19 @@
+Hoptos is a single-player 3D action game. There is no account, no sign-in, no ads, no in-app purchase, no remote configuration, no feature flags, no code download and no developer-run server. All game code, art, sound and text is inside this build. Nothing in the app can change without a new version.
+
+HOW TO SEE EVERYTHING
+1. First screen: PLAY and SETTINGS. The Game Center world ranking is at the top right.
+2. PLAY opens the hero screen. On the left: Daily run, Quests, Shop, Notebook, Settings.
+3. Quests lists every locked hero, weapon and map and how to unlock it by playing. Notebook lists all weapons, motifs, charms and enemies. Shop sells permanent upgrades for coins earned in the game only. Coins cannot be bought.
+4. START begins the Journey: three maps, then a final arena called The Summit. Move with the left thumb, jump and ram with the two buttons at the right. Weapons fire on their own.
+5. On each map, stand at the boss gate (blue ring, shown on the map) to call the boss, or wait: it comes by itself after 7 minutes. When it is beaten the gate becomes a portal to the next map, and a night with stronger enemies starts until you enter it.
+6. The Summit: one giant boss, then an endless night until the hero falls.
+A full Journey takes about 25 minutes. The attached video shows the later parts.
+"Pick a map" on the hero screen starts from a single map. The fourth map there (Frost Plateau) and the Normal and Hard levels unlock by winning, as shown on screen.
+
+GAME CENTER
+Optional. Leaderboard "Hoptos World Ranking" (com.must3y.hoptos.puan) receives the best score of a run. The game is fully playable without signing in.
+
+NETWORK
+Game Center is the only online feature. Settings > About has the Privacy policy and Support links, which open in Safari.
+
+The app is made for iPhone and runs in landscape. We also checked the layout at the screen sizes used on iPad.

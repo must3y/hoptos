@@ -1,4 +1,4 @@
-// Üç boyut kütüphanesi: önce yandaki dosya, olmazsa CDN
+// Üç boyut kütüphanesi: yandaki dosya
 const T = await import('./three.module.min.js');
 const $ = i => document.getElementById(i), V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z);
 const { sin, cos, PI, min, max, abs, floor, round, random, sqrt, hypot, atan2 } = Math, TAU = PI * 2;
@@ -9,7 +9,7 @@ const angd = (a, b) => { let d = (b - a) % TAU; if (d > PI) d -= TAU; if (d < -P
 
 /* ── Kayıt ── */
 const KEY = 'hoptos1';
-/* Mağaza uygulamasında kayıt telefonun kalıcı deposuna da yazılır; tarayıcı deposu silinirse oradan döner */
+/* Mağaza uygulamasında kayıt telefonun kalıcı deposuna da yazılır; ilk depo silinirse oradan döner */
 const APP = window.Capacitor?.isNativePlatform?.() ? window.Capacitor : null;
 if (APP) try { if (!localStorage.getItem(KEY)) { const r = await Promise.race([APP.nativePromise('Preferences', 'get', { key: KEY }), new Promise(f => setTimeout(f, 1500))]); if (r?.value) localStorage.setItem(KEY, r.value) } } catch { }
 let keepT = 0; const keepSave = () => { clearTimeout(keepT); keepT = 0; APP.nativePromise('Preferences', 'set', { key: KEY, value: JSON.stringify(save) }).catch(() => { }) };
