@@ -46,11 +46,18 @@ const MAPS = [
   { id: 'kor', name: 'Kor Dağı', sub: 'Gece, bazalt ve akan lav', hor: 0xc2527a, zen: 0x1c1f5e, sun: 0xffd0b8, hemi: 0x9a8cff, gnd: 0x7a2f3a, cl: 0x7a4a9a, sd: [.35, .6, -.55], a: 0x7a629a, b: 0x624e84, g1: 0xb04a6a, g2: 0xf08a5a, s: [0x9a86c0, 0x5f4c88, 0x413262], tint: [.35, 1.35, 1.05], glow: 1, bpm: 268, met: [2, 2, 2, 3], seed: 41,
     gen(x, z) { const a = clamp(fbm(x / 40, z / 40) * 1.5 - .25, 0, 1), rv = abs(fbm(x / 52 + 31, z / 52 + 12) - .5), lava = 1 - smooth(.013, .027, rv), t = a * 5.4, f = floor(t), fr = t - f, w = lerp(.11, .44, smooth(.46, .62, vn(x / 24 + 70, z / 24))); let h = (f + smooth(.5 - w, .5 + w, fr)) * 2.6 + fbm(x / 9 + 3, z / 9) * .7; h = lerp(h, 1.1, 1 - smooth(.03, .11, rv)); return [h - lava * .45, lava, lava > .02 ? 0 : smooth(.5, .62, fbm(x / 15 + 8, z / 15 + 77))] } },
   { id: 'kar', name: 'Buz Yaylası', sub: 'Donmuş göller, ahşap evler', hor: 0xffd3dc, zen: 0x3a6fd0, sun: 0xfff0e0, hemi: 0xc8dcff, gnd: 0x8fa8d8, cl: 0xffffff, sd: [.6, .42, .5], a: 0xf4f8ff, b: 0xd6e4fa, g1: 0x8fb0b8, g2: 0xd8ecf0, s: [0xffffff, 0x9db4dc, 0x6c84b8], tint: [1.5, .35, .55], glow: 0, bpm: 244, met: [3, 2, 2], seed: 63,
-    gen(x, z) { const a = clamp(fbm(x / 50, z / 50) * 1.5 - .25, 0, 1), t = a * 5.6, f = floor(t), fr = t - f, w = lerp(.13, .47, smooth(.4, .58, vn(x / 28 + 33, z / 28))), h = (f + smooth(.5 - w, .5 + w, fr)) * 2.2 + fbm(x / 13 + 4, z / 13) * 1.1, ice = (1 - smooth(.24, .32, a)) * smooth(.4, .46, vn(x / 24 + 14, z / 24)); return [lerp(h, 2.2, ice), ice, ice > .05 ? 0 : smooth(.58, .68, fbm(x / 14 + 9, z / 14 + 2))] } }
+    gen(x, z) { const a = clamp(fbm(x / 50, z / 50) * 1.5 - .25, 0, 1), t = a * 5.6, f = floor(t), fr = t - f, w = lerp(.13, .47, smooth(.4, .58, vn(x / 28 + 33, z / 28))), h = (f + smooth(.5 - w, .5 + w, fr)) * 2.2 + fbm(x / 13 + 4, z / 13) * 1.1, ice = (1 - smooth(.24, .32, a)) * smooth(.4, .46, vn(x / 24 + 14, z / 24)); return [lerp(h, 2.2, ice), ice, ice > .05 ? 0 : smooth(.58, .68, fbm(x / 14 + 9, z / 14 + 2))] } },
+  /* son savaş: ufak, yuvarlak bir zirve (R = yarıçap); yalnız yolculuğun sonunda açılır */
+  { id: 'zirve', name: 'Zirve', R: 36, hor: 0xffa98c, zen: 0x2b2f86, sun: 0xffe0c0, hemi: 0xc0c4ff, gnd: 0x7a6ab0, cl: 0xffc2b4, sd: [-.55, .4, .55], a: 0xeef0ff, b: 0xc9cff2, g1: 0x9a8fd0, g2: 0xc6b8ee, s: [0xe6e4ff, 0x8f8ad0, 0x585494], tint: [1.35, .4, .9], glow: 0, bpm: 272, met: [2, 2, 2, 2, 3], seed: 88,
+    gen(x, z) { const q = hypot(x, z) + (vn(x / 5, z / 5) - .5) * 3, top = 14 + fbm(x / 16, z / 16) * 1.3, ice = smooth(.56, .62, vn(x / 11 + 14, z / 11)) * (1 - smooth(28, 32, q)); return [lerp(top, -6 + fbm(x / 14, z / 14) * 7, smooth(39, 50, q)), ice, 0] } }
 ];
+/* haritadan başlanabilen harita sayısı, yolculuğun sırası (3 harita + zirve) */
+const PLAY = 4, SEQ = [0, 1, 2, 4];
 let M = MAPS[0];
 const gi = (i, j) => HM[clamp(j, 0, N) * (N + 1) + clamp(i, 0, N)];
 function H(x, z) { const u = clamp((x / SZ + .5) * N, 0, N - .001), v = clamp((z / SZ + .5) * N, 0, N - .001), i = u | 0, j = v | 0, a = u - i, b = v - j, k = j * (N + 1) + i; return (HM[k] * (1 - a) + HM[k + 1] * a) * (1 - b) + (HM[k + N + 1] * (1 - a) + HM[k + N + 2] * a) * b }
+/* oyun alanının sınırı: açık haritada kare, zirvede daire */
+const hem = (x, z, k) => { if (!M.R) { const l = SZ * k; return [clamp(x, -l, l), clamp(z, -l, l)] } const q = hypot(x, z), l = M.R - (.435 - k) * 60; return q > l ? [x / q * l, z / q * l] : [x, z] };
 const mask = (x, z, c) => AX[(clamp(round((z / SZ + .5) * N), 0, N) * (N + 1) + clamp(round((x / SZ + .5) * N), 0, N)) * 3 + c];
 const grad = (x, z) => [(H(x + .6, z) - H(x - .6, z)) / 1.2, (H(x, z + .6) - H(x, z - .6)) / 1.2];
 

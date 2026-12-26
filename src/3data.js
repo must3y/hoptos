@@ -56,7 +56,7 @@ const IT = {
 const HERO = {
   tos: { n: 'Gus', t: 'Keçi', w: 'boynuz', d: 'Tos hasarı her seviyede artar.', hp: 110, sp: 1 }, karabas: { n: 'Bruno', t: 'Köpek', w: 'davul', d: 'Kalın postu her 5 seviyede zırh kazanır.', hp: 140, sp: .95 }, pamuk: { n: 'Mochi', t: 'Kedi', w: 'yumak', d: 'İki kez zıplar, kritiği yüksektir.', hp: 90, sp: 1.08 }, lokman: { n: 'Stilts', t: 'Leylek', w: 'tuy', d: 'Zıplamayı basılı tutunca süzülür.', hp: 90, sp: 1.04 }, tosba: { n: 'Tank', t: 'Kaplumbağa', w: 'testi', d: 'Kabuğuyla uzun tos atar, ağırdır.', hp: 160, sp: .88 }, oter: { n: 'Rocco', t: 'Horoz', w: 'ayna', d: 'Çabuk öğrenir, deneyimi yüksektir.', hp: 95, sp: 1.06 }, horguc: { n: 'Dune', t: 'Deve', w: 'kilim', d: 'Çok altın bulur, sandıkları ucuza açar.', hp: 125, sp: .97 }, bal: { n: 'Bumble', t: 'Ayı', w: 'ari', d: 'Canı kendi kendine hızla dolar.', hp: 170, sp: .9 }
 };
-const DIF = [{ n: 'Kolay', hp: 1, dm: .85, g: 1, q: 1 }, { n: 'Normal', hp: 1.8, dm: 1.35, g: 1.7, q: 1.2 }, { n: 'Zor', hp: 3.1, dm: 1.8, g: 2.8, q: 1.4 }];
+const DIF = [{ n: 'Kolay', hp: 1, dm: .72, g: 1, q: 1 }, { n: 'Normal', hp: 1.8, dm: 1.35, g: 1.7, q: 1.2 }, { n: 'Zor', hp: 3.1, dm: 1.8, g: 2.8, q: 1.4 }];
 const SHOP = [['hp', 'Sağlam Kürk', 'En fazla can +8', 8, 20], ['dmg', 'Sivri Boynuz', 'Hasar +4%', 8, 25], ['sp', 'Hafif Ayak', 'Koşu hızı +2%', 6, 25], ['ram', 'Sert Kafa', 'Tos hasarı +12%', 6, 25], ['xp', 'Açıkgöz', 'Deneyim +4%', 6, 30], ['g', 'Bol Kese', 'Altın +8%', 6, 30], ['rer', 'Kart Değiştirme', 'Her tur +1 hak', 4, 45], ['rev', 'İkinci Can', 'Turda bir kez kalkarsın', 1, 260]];
 /* Görevler: açılan her şey buradan gelir. a = [kimlik, yazı, sayaç, hedef, ödül türü, ödül] */
 const TASK = [
@@ -69,7 +69,7 @@ const TASK = [
   ['a6', 'Günün turunu kazan', 'dwin', 1, 'a', 120], ['a7', '5 farklı sınav kazan', 'chalk', 5, 'a', 200], ['a1', 'Bir turda 3000 düşman devir', 'rk', 3000, 'a', 60], ['a2', 'Normal zorlukta patron devir', 'd1', 1, 'a', 100], ['a3', 'Zor zorlukta patron devir', 'd2', 1, 'a', 250], ['a4', '30000 düşman devir', 'kill', 30000, 'a', 200], ['a5', 'Gece baskınında 2 dakika dayan', 'night', 120, 'a', 150]
 ];
 /* Sınavlar: turun kuralını değiştirir */
-const CHAL = { dev: ['Devler Günü', 'Düşmanlar iri ve dayanıklı, sayıları az'], hizli: ['Acele Et', 'Baskına yalnız 3 dakika var'], cam: ['Cam Post', 'Canın üçte bir, hasarın iki katı'], tek: ['Tek Silah', 'Yalnız başlangıç silahın var'], yayli: ['Yaylı Zemin', 'Durmadan zıplarsın, yerçekimi az'], fakir: ['Kuru Kese', 'Sandık ve satıcı yok'], gece: ['Zifiri', 'Göz gözü görmüyor'], sel: ['Göz Seli', 'Yalnız gözler gelir, ama iki kat'] };
+const CHAL = { dev: ['Devler Günü', 'Düşmanlar iri ve dayanıklı, sayıları az'], hizli: ['Acele Et', 'Patron 3 dakikada kendisi gelir'], cam: ['Cam Post', 'Canın üçte bir, hasarın iki katı'], tek: ['Tek Silah', 'Yalnız başlangıç silahın var'], yayli: ['Yaylı Zemin', 'Durmadan zıplarsın, yerçekimi az'], fakir: ['Kuru Kese', 'Sandık ve satıcı yok'], gece: ['Zifiri', 'Göz gözü görmüyor'], sel: ['Göz Seli', 'Yalnız gözler gelir, ama iki kat'] };
 /* Şerbetler: yerden alınan kısa güçler */
 const POT = [['Hız iksiri', 'Koşu hızı +50%', 0x3fc8f0, 9], ['Öfke iksiri', 'Hasar iki katı', 0xff4a3a, 9], ['Demir iksiri', 'Hasar almazsın', 0xf2b63c, 6], ['Ayaz iksiri', 'Herkes donar', 0xa8ecff, 5], ['Altın iksiri', 'Altın üç katı', 0x5ae08a, 12], ['Mıknatıs iksiri', 'Yerdeki her şey sana gelir', 0xc88aff, 0]];
 const LOCK = { h: {}, w: {}, n: {}, m: {}, s: {} }; for (const t of TASK) if (t[4] !== 'a') LOCK[t[4]][t[5]] = t;

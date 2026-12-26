@@ -7,10 +7,13 @@
 - İçerik global olsun: Türkiye'ye özel ad kullanma.
 - Kayıt anahtarı `hoptos1` (localStorage). Eski kayıtlar açılmaya devam etmeli.
 - Oyun telefonda hep yan oynanır. Dik tutulan telefonda `#app.rot` alanı 90 derece döner, dokunuşlar `spot(e)` ile çevrilir. Ekran ölçüleri için vw/vh yerine cqw/cqh ve `@container` kullan. Mağaza paketinde yönü landscape kilitle.
-- Patrondan sonra `openGate()`: kapı geçit olur, kısa mola (`G.calm`) sonrası gece başlar, oyuncu istediği an geçer. Son haritada ve günün turunda geçit zafer ekranına çıkar (`G.nx`). "Geceye devam" düğmesi yok.
+- Patrondan sonra `openGate()`: kapı geçit olur, kısa mola (`G.calm`) sonrası gece başlar, oyuncu istediği an geçer. Günün turunda geçit zafer ekranına çıkar (`G.nx`). Patron öncesinde gece yok: oyuncu patronu kapıdan çağırır, 7 dakika (`RUN`) dolarsa patron kendisi gelir (`callBoss`). "Geceye devam" düğmesi yok.
 - Gece dengesi: `tests/gece.py` otomatik oyuncuyu ölene kadar gecede tutar; hedef yükseltmesiz 1-3 dakika. Vuruş artışı `nightDm()`, can artışı `hpT()`.
 - Tos sırasında ekran dondurma (`hstop`) kullanma: telefonda takılma gibi görünüyor. Titreşim atılım başına bir kez.
-- Tur türleri: yolculuk (4 harita, `G.j`, `G.stage`) ve seçilen haritadan başlama (`G.full` false). Yolculuk kaydı `save.run`, her haritanın başında yazılır.
+- Tur türleri: yolculuk (`SEQ`: 3 harita + Zirve, `G.j`, `G.stage`) ve seçilen haritadan başlama (`G.full` false). Yolculuk kaydı `save.run`, her haritanın başında yazılır.
+- Zirve (`MAPS[4]`, `R` = yarıçap, `G.fin`): ufak yuvarlak alan, dev patron `devi` (`big`), sonra tur bitene kadar gece; kapı yok. Alan sınırı her yerde `hem()`. Buz Yaylası yolculukta yok, "Harita seç"te var.
+- Başlangıç zorluğu: `warm()` ilk haritada sürüyü yavaş büyütür. `tests/basla.py 1 8` acemi oyuncuyu taklit eder; hedef 3 dakikadan önce ölmemesi.
+- Her ekranın `.top` şeridinde sabit geri tuşu (`.gb`) var, yeni ekran eklersen onu da ekle (`tests/geri.py`).
 - `main` dalı GitHub Pages ile yayınlanır.
 - iPhone paketi: Capacitor 8 + Codemagic (`codemagic.yaml`). `python3 build.py --www` uygulamaya girecek dosyaları hazırlar, `tools/ios_ayar.py` Xcode projesini ayarlar (yalnız iPhone, yalnız yan ekran). `ios/` klasörü depoya girmez. Sürüm `package.json` içindeki "version".
 - Capacitor 8.5'in altına inme: Xcode 27 ile derlenen uygulama UIScene olmadan iOS 27'de açılışta kapanır. En düşük iOS sürümü 16.0, `tools/ios_ayar.py` tüm parçalara uygular.

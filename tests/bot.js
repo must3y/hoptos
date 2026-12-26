@@ -11,5 +11,5 @@ think(){let mx=0,mz=0,n=0,cx=0,cz=0;const add=(dx,dz,w)=>{const l=H(dx,dz)||1;mx
  for(const w of F.waves)if(w.h&&!w.done){const q=H(P.x-w.x,P.z-w.z)-w.r;if(q>0&&q<w.sp*.2)F.hop()}
  if(n>=3){F.ram()}else if(n>=1&&Math.random()<.05)F.ram();if(Math.random()<.05)F.hop();
  const l=H(mx,mz);if(l<.05){F.inp.x=F.inp.y=0;return}mx/=l;mz/=l;const fx=Math.sin(P.cy),fz=Math.cos(P.cy);F.inp.y=mx*fx+mz*fz;F.inp.x=-mx*fz+mz*fx},
-card(){const o=F.offer;let b=0,s=-9;o.forEach((c,i)=>{const v=(c.t=='e'?20:c.t=='w'?(F.wp[c.k]?3:4):c.t=='i'?(c.c<=G.gold?5:-5):2.6)+c.r+Math.random();if(v>s){s=v;b=i}});if(s<-2)F.back();else F.choose(b)},
+card(){const o=F.offer;let b=0,s=-9;o.forEach((c,i)=>{const v=(c.t=='e'?20:c.t=='w'?(F.wp[c.k]?3:4):c.t=='i'?(c.c<=G.gold?5:-9):2.6)+c.r+Math.random();if(v>s){s=v;b=i}});if(s<-2)F.back();else F.choose(b)},
 run(sec){for(let i=0;i<sec*60;i++){if(G.st=='lvl')this.card();if(G.st!='play')return;if(i%7==0)this.think();F.step(1/60);if(++this.k%2400==0)this.log.push([Math.round(G.t),'lv'+G.lv,'hp'+Math.round(P.hp)+'/'+F.st.hp,'f'+F.foes.length,'k'+G.kills,'g'+G.gold,'c'+G.chests,G.boss?'boss'+Math.round(100*G.boss.hp/G.boss.max):''].join(' '))}},k:0}}

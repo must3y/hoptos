@@ -239,7 +239,7 @@ Gece baskınında 2 dakika dayan|Survive 2 minutes of the night raid|Überlebe 2
 Devler Günü|Day of Giants|Tag der Riesen|Día de gigantes|Dia dos gigantes
 Düşmanlar iri ve dayanıklı, sayıları az|Foes are big and tough, but fewer|Gegner sind groß und zäh, aber weniger|Enemigos grandes y duros, pero menos|Inimigos grandes e fortes, mas em menor número
 Acele Et|Hurry Up|Beeil dich|Date prisa|Corra
-Baskına yalnız 3 dakika var|Only 3 minutes until the raid|Nur 3 Minuten bis zum Sturm|Solo 3 minutos hasta el asalto|Só 3 minutos até o ataque
+Patron 3 dakikada kendisi gelir|The boss comes on its own after 3 minutes|Der Boss kommt nach 3 Minuten von selbst|El jefe llega solo a los 3 minutos|O chefe chega sozinho em 3 minutos
 Cam Post|Glass Skin|Glashaut|Piel de cristal|Pele de vidro
 Canın üçte bir, hasarın iki katı|A third of the health, twice the damage|Ein Drittel Leben, doppelter Schaden|Un tercio de vida, doble de daño|Um terço da vida, dobro do dano
 Tek Silah|One Weapon|Eine Waffe|Un arma|Uma arma
@@ -424,7 +424,6 @@ Hazır olunca gir, sonraki harita açılır|Enter when ready to reach the next m
 Hazır olunca gir, turu zaferle bitir|Enter when ready to finish with a win|Geh hinein, um mit einem Sieg zu enden|Entra cuando quieras para terminar con victoria|Entre quando quiser para terminar com vitória
 İstediğin an geçide gir|Enter the portal whenever you like|Geh ins Portal, wann du willst|Entra en el portal cuando quieras|Entre no portal quando quiser
 Gecede {0} dayandın|You lasted {0} in the night|Du hast {0} in der Nacht überlebt|Aguantaste {0} en la noche|Você aguentou {0} na noite
-Patron kapısını bul ya da dayan|Find the boss gate or hold out|Finde das Bosstor oder halte durch|Busca la puerta del jefe o resiste|Ache o portão do chefe ou resista
 Dünya sıralaması|World ranking|Weltrangliste|Clasificación mundial|Ranking mundial
 {0} oyuncu|{0} players|{0} Spieler|{0} jugadores|{0} jogadores
 Yükleniyor…|Loading…|Lädt …|Cargando…|Carregando…
@@ -435,3 +434,13 @@ Bağlan|Connect|Verbinden|Conectar|Conectar
 Tüm zamanlar|All time|Insgesamt|Histórico|Geral
 Bu hafta|This week|Diese Woche|Esta semana|Esta semana
 Yolculuk ve harita turlarındaki en iyi puan|Best score from journeys and map runs|Beste Punktzahl aus Reisen und Kartenläufen|Mejor puntuación en viajes y mapas|Melhor pontuação em jornadas e mapas
+Final|Final|Finale|Final|Final
+Zirve|The Summit|Der Gipfel|La cumbre|O cume
+Son savaş|The last fight|Der letzte Kampf|La última batalla|A última batalha
+Buz Devi|Frost Giant|Frostriese|Gigante de hielo|Gigante de gelo
+Son 1 dakika|One minute left|Noch 1 Minute|Queda 1 minuto|Falta 1 minuto
+Kapıdan çağır, yoksa patron kendisi gelir|Call the boss at the gate, or it comes to you|Ruf den Boss am Tor, sonst kommt er zu dir|Llama al jefe en la puerta o vendrá a por ti|Chame o chefe no portão ou ele vem até você
+Zirve senin!|The summit is yours!|Der Gipfel gehört dir!|¡La cumbre es tuya!|O cume é seu!
+Şimdi son gece: dayanabildiğin kadar dayan|Now the last night: hold out as long as you can|Jetzt die letzte Nacht: halte so lange durch, wie du kannst|Ahora la última noche: aguanta todo lo que puedas|Agora a última noite: aguente o quanto puder
+Dayanabildiğin kadar dayan|Hold out as long as you can|Halte so lange durch, wie du kannst|Aguanta todo lo que puedas|Aguente o quanto puder
+Üç haritayı geçince dev patron burada bekler|Clear three maps and the giant boss waits here|Schaffe drei Karten, dann wartet hier der Riesenboss|Supera tres mapas y el jefe gigante te espera aquí|Passe por três mapas e o chefe gigante espera aqui
