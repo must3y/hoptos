@@ -1,5 +1,8 @@
-"""src/ içindeki parçaları tek index.html dosyasında birleştirir: python3 build.py"""
+"""src/ içindeki parçaları tek index.html dosyasında birleştirir: python3 build.py
+Mağaza uygulamasına girecek dosyalar için: python3 build.py --www (www/ klasörünü hazırlar)"""
 import json
+import shutil
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -13,3 +16,12 @@ table = ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows)
 page = page.replace("const TXT = [];", "const TXT = [\n" + table + "\n];")
 (ROOT / "index.html").write_text(page, "utf-8")
 print("index.html", len(page))
+
+if "--www" in sys.argv:
+    out = ROOT / "www"
+    shutil.rmtree(out, ignore_errors=True)
+    out.mkdir()
+    for f in ["index.html", "three.module.min.js", "icon.png", "manifest.webmanifest"]:
+        shutil.copy(ROOT / f, out / f)
+    shutil.copytree(ROOT / "fonts", out / "fonts")
+    print("www/", sum(f.stat().st_size for f in out.rglob("*") if f.is_file()) // 1024, "KB")

@@ -4,18 +4,27 @@
 <meta charset="utf-8">
 <title>Hoptos</title>
 <meta name="claude:search" content="Hoptos, telefonda ve bilgisayarda oynanan 3D hayatta kalma oyunu. Sekiz hayvan kahramanla geniş haritalarda koşup zıplanır, sürüye toslanır; silahlar kendiliğinden ateş eder. Dört harita, üç zorluk, sınavlar, günün turu; Türkçe, İngilizce, Almanca, İspanyolca, Portekizce. Survivors-like, roguelite, bullet heaven.">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Hoptos">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png">
 <meta name="theme-color" content="#4f9fe0">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@500;700;900&display=swap">
 <style>
+@font-face{font-family:Bungee;font-weight:400;font-display:swap;src:url(fonts/bungee-latin-ext-400.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-02BA}
+@font-face{font-family:Bungee;font-weight:400;font-display:swap;src:url(fonts/bungee-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2018-2026,U+2190-2193}
+@font-face{font-family:Rubik;font-weight:500;font-display:swap;src:url(fonts/rubik-latin-ext-500.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-02BA}
+@font-face{font-family:Rubik;font-weight:500;font-display:swap;src:url(fonts/rubik-latin-500.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2018-2026,U+2190-2193}
+@font-face{font-family:Rubik;font-weight:700;font-display:swap;src:url(fonts/rubik-latin-ext-700.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-02BA}
+@font-face{font-family:Rubik;font-weight:700;font-display:swap;src:url(fonts/rubik-latin-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2018-2026,U+2190-2193}
+@font-face{font-family:Rubik;font-weight:900;font-display:swap;src:url(fonts/rubik-latin-ext-900.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-02BA}
+@font-face{font-family:Rubik;font-weight:900;font-display:swap;src:url(fonts/rubik-latin-900.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2018-2026,U+2190-2193}
 :root{--cream:#fff3dc;--ink:#2a1836;--red:#c92f3e;--redd:#8a1a2c;--indigo:#23366e;--gold:#f2b63c;--teal:#2f8f8a;--big:Bungee,"Arial Black",Impact,sans-serif}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;min-width:0}
 html,body{margin:0;height:100%;overflow:hidden;background:#4f9fe0;color:var(--ink);font:500 16px/1.35 Rubik,"Trebuchet MS",sans-serif;touch-action:none;user-select:none;-webkit-user-select:none;overscroll-behavior:none}
-#app{position:fixed;inset:0;overflow:hidden;container-type:size}
+#app{position:fixed;inset:0;overflow:hidden;container-type:size;--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px)}
+/* çentikli telefonlarda düğme ve yazılar çentiğin altında kalmasın */
+.scr{border:solid transparent;border-width:0 var(--sr) 0 var(--sl);background-origin:border-box!important}
 /* telefon dik tutulsa da oyun yan durur */
-#app.rot{inset:auto;top:0;left:100vw;width:100vh;height:100vw;width:100dvh;height:100dvw;transform:rotate(90deg);transform-origin:0 0}
+#app.rot{--sl:env(safe-area-inset-top,0px);--sr:env(safe-area-inset-bottom,0px);inset:auto;top:0;left:100vw;width:100vh;height:100vw;width:100dvh;height:100dvw;transform:rotate(90deg);transform-origin:0 0}
 #app.rot .scr{touch-action:pan-x pan-y}
 #gl,#ov{position:absolute;inset:0;width:100%;height:100%;display:block}#ov{pointer-events:none}
 button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation}
@@ -31,7 +40,7 @@ h1,h2,#lv,#tm,#hn,#toast,#boss,.btn.r,#load{text-transform:uppercase}#toast smal
 #hud{position:absolute;inset:0;pointer-events:none;color:#fff;text-shadow:0 2px 0 var(--ink),0 0 5px rgba(42,24,54,.6)}
 #xp{position:absolute;left:0;right:0;top:0;height:15px;background:var(--ink);border-bottom:3px solid var(--ink)}
 #xp i{display:block;height:100%;width:0;background:repeating-linear-gradient(135deg,#ffd35a 0 9px,#f2a02c 9px 18px)}
-#tl{position:absolute;left:12px;top:24px}
+#tl{position:absolute;left:calc(12px + var(--sl));top:24px}
 #lv{font:400 20px/1 var(--big)}
 #hpb{position:relative;width:min(42cqw,190px);height:24px;margin-top:6px;border:3px solid var(--ink);background:#5a2438;transform:skewX(-9deg);overflow:hidden}
 #hpb i{position:absolute;inset:0;background:linear-gradient(#ff7a6a,#d8343f 55%,#a81f34);transform-origin:left}
@@ -41,7 +50,7 @@ h1,h2,#lv,#tm,#hn,#toast,#boss,.btn.r,#load{text-transform:uppercase}#toast smal
 .ic em{position:absolute;right:-4px;bottom:-5px;background:var(--ink);color:#fff;font:700 11px/14px Rubik,sans-serif;padding:0 4px;text-shadow:none}
 #mid{position:absolute;left:50%;top:22px;transform:translateX(-50%);text-align:center}
 #tm{font:400 27px/1 var(--big)}#kc{font-weight:700;font-size:14px;margin-top:3px}
-#tr{position:absolute;right:12px;top:24px;display:grid;justify-items:end;gap:7px}
+#tr{position:absolute;right:calc(12px + var(--sr));top:24px;display:grid;justify-items:end;gap:7px}
 #mm{width:104px;height:104px;border-radius:50%;border:4px solid var(--ink);box-shadow:0 0 0 2.500px var(--gold);background:var(--ink);display:block}
 #mmb{pointer-events:auto;border-radius:50%;position:relative}#mmb::after{content:"+";position:absolute;right:0;bottom:0;width:28px;height:28px;border-radius:50%;background:var(--gold);border:3px solid var(--ink);color:var(--ink);font:900 20px/20px Rubik,sans-serif;text-shadow:none}
 #gd{font:400 18px/1 var(--big);display:flex;gap:5px;align-items:center}#gd svg{width:20px;height:20px}
@@ -49,14 +58,14 @@ h1,h2,#lv,#tm,#hn,#toast,#boss,.btn.r,#load{text-transform:uppercase}#toast smal
 #boss{position:absolute;left:50%;top:86px;width:min(54cqw,460px);transform:translateX(-50%);text-align:center;font:400 16px/1.1 var(--big)}
 #boss div{height:16px;border:3px solid var(--ink);background:#3a1430;margin-top:4px;transform:skewX(-9deg)}#boss i{display:block;height:100%;background:linear-gradient(#ffb04a,#e2442a)}
 #btn button{position:absolute;pointer-events:auto;border-radius:50%;touch-action:none}#btn svg{width:100%;height:100%;display:block;overflow:visible}
-#bh{right:20px;bottom:34px;width:104px;height:104px}#br{right:116px;bottom:104px;width:88px;height:88px}
+#bh{right:calc(20px + var(--sr));bottom:34px;width:104px;height:104px}#br{right:calc(116px + var(--sr));bottom:104px;width:88px;height:88px}
 #btn button.on{transform:scale(.92)}
 #toast{position:absolute;left:0;right:0;top:27%;text-align:center;font:400 clamp(24px,7cqw,40px)/1.05 var(--big);padding:0 16px;opacity:0;transition:opacity .2s}#toast small{display:block;font:700 17px/1.25 Rubik,sans-serif;margin-top:5px}
 #ban{position:absolute;left:50%;top:150px;transform:translate(-50%,-30px);opacity:0;transition:.25s;background:var(--cream);color:var(--ink);text-shadow:none;border:3px solid var(--ink);box-shadow:0 4px 0 var(--ink);display:flex;gap:10px;align-items:center;padding:7px 14px 7px 8px;width:max-content;max-width:88cqw}
 #ban.in{opacity:1;transform:translate(-50%,0)}#ban svg{width:44px;height:44px;flex:none}#ban b{display:block;font-weight:900;line-height:1.15}#ban span{font-size:14px}
 #tip{position:absolute;left:50%;bottom:232px;transform:translateX(-50%);background:var(--ink);padding:9px 16px;font-weight:700;width:max-content;max-width:86cqw;text-align:center;text-shadow:none}
 #vig{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .2s;background:radial-gradient(ellipse at center,transparent 48%,rgba(200,20,40,.75))}
-@container (orientation:landscape) and (max-height:560px){#ban{top:112px}#tip{bottom:26px}#mm{width:84px;height:84px}#boss{top:74px}#bh{width:96px;height:96px;bottom:22px;right:26px}#br{width:82px;height:82px;right:126px;bottom:70px}}
+@container (orientation:landscape) and (max-height:560px){#ban{top:112px}#tip{bottom:26px}#mm{width:84px;height:84px}#boss{top:74px}#bh{width:96px;height:96px;bottom:22px;right:calc(26px + var(--sr))}#br{width:82px;height:82px;right:calc(126px + var(--sr));bottom:70px}}
 @container (max-width:480px) and (orientation:portrait){#boss{top:206px;width:78cqw}#ban{top:256px}#mid{top:24px;left:54%}#kc{font-size:12px;white-space:nowrap}#tm{font-size:23px}#hpb{width:34cqw}#bag{grid-template-columns:repeat(4,30px)}#toast{top:34%}}
 </style>
 <div id="hud" class="hide">
@@ -125,7 +134,7 @@ h1{margin:0;font:400 clamp(58px,17.500cqw,120px)/.9 var(--big);color:var(--cream
 .tk button.sel{background:var(--teal);color:#fff}
 .bk{width:min(100%,860px)}.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}.cl{border:3px solid var(--ink);background:#fff;padding:7px 5px;display:grid;justify-items:center;align-content:start;gap:3px;text-align:center}.cl svg{width:46px;height:46px}.cl b{font-weight:900;font-size:14px;line-height:1.1}.cl span{font-size:13px;line-height:1.2;color:#6a4a5c}.cl em{font:400 20px/1.3 var(--big)}.cl.lk{background:#dccfb8}.cl.lk svg{opacity:.55}.cl.of{background:#4a3a56;color:#fff}.cl.of span{color:#ffb0b8}.cl.of svg{opacity:.4}
 .lgs{grid-column:1/-1}.lgs .row{grid-column:1/3;gap:6px;grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(92px,1fr))}.lgs .seg button{min-width:0;font-size:14px;min-height:42px}.sl .seg button{background:var(--ink)}.sl .seg button.on{background:var(--gold)}
-#pw{position:absolute;left:12px;top:190px;display:grid;gap:5px;justify-items:start}#pw span{border:3px solid var(--ink);color:var(--ink);text-shadow:none;font-weight:900;font-size:13px;line-height:1;padding:5px 8px}
+#pw{position:absolute;left:calc(12px + var(--sl));top:190px;display:grid;gap:5px;justify-items:start}#pw span{border:3px solid var(--ink);color:var(--ink);text-shadow:none;font-weight:900;font-size:13px;line-height:1;padding:5px 8px}
 </style>
 <div id="title" class="scr"><div id="logo"><h1 aria-label="Hoptos"><span style="--i:0;--r:-6deg;--y:4px">H</span><span style="--i:1;--r:4deg;--y:-5px">O</span><span style="--i:2;--r:-3deg;--y:3px">P</span><span style="--i:3;--r:5deg;--y:-4px">T</span><span style="--i:4;--r:-4deg;--y:3px">O</span><span style="--i:5;--r:6deg;--y:-2px">S</span></h1><div class="kil"></div></div>
 <div class="col"><div id="soft" class="hide" style="background:var(--cream);border:3px solid var(--ink);padding:9px 12px;font-weight:700;font-size:14px;line-height:1.3">Tarayıcın ekran kartını kullanmıyor, oyun bu yüzden kasar. Tarayıcı ayarlarından donanım hızlandırmayı aç.</div><div id="tst"></div><button class="btn hide" id="bcont" style="background:var(--teal);color:#fff"></button><button class="btn r" id="bgo">Oyna</button><button class="btn" id="bday" style="background:var(--gold)">Günün turu</button><div class="row t4"><button class="btn" id="btask">Görevler</button><button class="btn" id="bshop">Mağaza</button><button class="btn" id="bbook">Defter</button><button class="btn" id="bset">Ayarlar</button></div></div></div>
@@ -137,7 +146,7 @@ h1{margin:0;font:400 clamp(58px,17.500cqw,120px)/.9 var(--big);color:var(--cream
 <div id="list" class="scr dim hide" style="justify-content:flex-start"><h2 id="lth"></h2><p class="sub" id="lts"></p><div class="pan" id="ltb"></div><div class="col"><button class="btn r" id="bback">Geri dön</button></div></div>
 <div id="set" class="scr dim hide"><h2>Ayarlar</h2><div class="pan" id="setb"></div><div class="col"><button class="btn r" id="bsok">Tamam</button></div></div>
 <div id="big" class="scr dim hide"><h2 id="bgh"></h2><p class="sub">Haritaya dokun, hedef koy</p><div id="bmw"><canvas id="bm"></canvas></div><div id="leg"></div><div class="col"><div class="row"><button class="btn" id="bcl">Hedefi sil</button><button class="btn" id="bmx" style="background:var(--gold)">Oyuna dön</button></div></div></div>
-<div id="fps" class="hide" style="position:absolute;left:8px;bottom:8px;background:var(--ink);color:#fff;font:700 13px/1 Rubik,sans-serif;padding:6px 8px;pointer-events:none"></div>
+<div id="fps" class="hide" style="position:absolute;left:calc(8px + var(--sl));bottom:8px;background:var(--ink);color:#fff;font:700 13px/1 Rubik,sans-serif;padding:6px 8px;pointer-events:none"></div>
 <div id="fade" style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;transition:opacity .4s"></div>
 <div id="load" class="scr" style="background:#4f9fe0;color:#fff;font:400 24px/1 var(--big)">Hazırlanıyor…</div>
 </div>

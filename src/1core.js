@@ -1,5 +1,5 @@
 // Üç boyut kütüphanesi: önce yandaki dosya, olmazsa CDN
-const T = await import('./three.module.min.js').catch(() => import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js'));
+const T = await import('./three.module.min.js');
 const $ = i => document.getElementById(i), V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z);
 const { sin, cos, PI, min, max, abs, floor, round, random, sqrt, hypot, atan2 } = Math, TAU = PI * 2;
 const clamp = (v, a, b) => v < a ? a : v > b ? b : v, lerp = (a, b, t) => a + (b - a) * t, rnd = (a, b) => a + random() * (b - a), pick = a => a[floor(random() * a.length)];
