@@ -28,7 +28,11 @@ workflows:
       - name: İmzalama
         script: xcode-project use-profiles
       - name: Derle
-        script: xcode-project build-ipa --workspace ios/App/App.xcworkspace --scheme App
+        script: |
+          xcode-project build-ipa --workspace ios/App/App.xcworkspace --scheme App && exit 0
+          echo "=== HATANIN SEBEBI ==="
+          grep -hE "error:|fatal|FAILED|requires|No such" -A4 /tmp/xcodebuild_logs/*.log | tail -60
+          exit 1
     artifacts:
       - build/ios/ipa/*.ipa
       - /tmp/xcodebuild_logs/*.log
