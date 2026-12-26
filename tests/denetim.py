@@ -1,0 +1,15 @@
+# Uzun denetim: otomatik oyuncu yolculuğu baştan sona oynar (canı korunur), her saniye bozukluk aranır. python3 tests/denetim.py <baş> <son>
+from lib import go
+import sys,os
+def f(pg):
+    J=pg.evaluate; J(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'bot.js')).read()); J("HOP.headless=true;HOP.save.q=0;HOP.quality(0)"); H=['tos','karabas','pamuk','lokman','tosba','oter','horguc','bal']
+    for i in range(int(sys.argv[1]),int(sys.argv[2])):
+        print(i,H[i%8],J('''([h,i])=>{const F=HOP,G=F.G,P=F.P,er={},add=(k,v)=>{er[k]??=[0,v+' t'+Math.round(G.t)+' h'+(G.stage+1)];er[k][0]++};try{F.save.mode='yol';F.save.chal='';F.save.dif=i%3==2?1:0;F.save.hero=h;F.save.up={hp:4,dmg:4,sp:2,ram:2,xp:2,g:2};F.start({seed:4000+i*7});BOT.gate=1e9;const st=new Map();let stuck=0,lx=0,lz=0,bs=0,bx=0,bz=0,bh=0,T0=0;
+        for(let s=0;s<2100&&G.st!='end';s++){BOT.gate=G.s>330?0:1e9;if(G.fin&&G.night>90)break;if(G.st=='play')P.hp=Math.max(P.hp,F.st.hp*.7);const mx=Math.max(Math.abs(P.x),Math.abs(P.z)),k0=G.kills;BOT.run(1);if(G.st=='lvl')BOT.card();if(G.st!='play'){if(++stuck>6){add('takili '+G.st+' '+F.mode,F.offer.length);F.back();stuck=0}continue}stuck=0;
+          for(const k of ['x','y','z','vx','vy','vz','hp','mom','cy'])if(!Number.isFinite(P[k]))add('P.'+k,'NaN');const R=F.edge(P.x,P.z);if(!G.fin&&R>.81||G.fin&&Math.hypot(P.x,P.z)>36.5)add('oyuncu disarida',R.toFixed(2));const g=F.H(P.x,P.z);if(P.y<g-1)add('oyuncu yer altinda',(P.y-g).toFixed(1));if(P.y>g+45)add('oyuncu cok yuksekte',(P.y-g).toFixed(1));
+          const seen=new Set();for(const e of F.foes){seen.add(e);if(!Number.isFinite(e.x+e.y+e.z+e.hp))add('dusman NaN',e.k);const q=Math.hypot(e.x-P.x,e.z-P.z),y=F.H(e.x,e.z);if(!e.th&&e.y<y-3)add('dusman yer altinda '+e.k,(e.y-y).toFixed(1));if(!G.fin&&F.edge(e.x,e.z)>.84)add('dusman disarida '+e.k,F.edge(e.x,e.z).toFixed(2));const o=st.get(e);if(o){if(Math.hypot(e.x-o[0],e.z-o[1])<.4&&q>4&&!e.fr&&!(e.fr>0)&&e.k!='mangal'&&!e.o.boss){o[2]++;if(o[2]>=8){add('dusman takili '+e.k,q.toFixed(0)+'m');o[2]=0}}else{o[0]=e.x;o[1]=e.z;o[2]=0}}else st.set(e,[e.x,e.z,0])}for(const e of st.keys())if(!seen.has(e))st.delete(e);
+          const b=G.boss;if(b){if(++bs>240){add('patron cok uzun',b.k+' %'+Math.round(100*b.hp/b.max));bs=0}if(!F.foes.includes(b))add('patron kayip',b.k)}else bs=0;
+          for(const m of F.gems)if(!G.fin&&F.edge(m.x,m.z)>.83)add('esya disarida '+m.k,F.edge(m.x,m.z).toFixed(2));if(F.foes.length>330)add('dusman cok',F.foes.length);if(F.gems.length>345)add('esya cok',F.gems.length);if(F.shots.length>400)add('atis cok',F.shots.length);
+          if(s%4==0){for(let q=0;q<3;q++)F.draw(1/30);const c=F.cam.position,y=F.H(c.x,c.z);if(c.y<y+.1)add('kamera yer altinda',(c.y-y).toFixed(1)+' patron'+!!b);if(!G.fin&&F.edge(c.x,c.z)>.9)add('kamera disarida',F.edge(c.x,c.z).toFixed(2))}}
+        return 'bitti '+G.st+' h'+(G.stage+1)+' t'+Math.round(G.t)+' sv'+G.lv+' | '+(Object.entries(er).map(([k,v])=>k+' x'+v[0]+' ('+v[1]+')').join(' ; ')||'temiz')}catch(e){return 'HATA '+e.stack.slice(0,500)}}''',[H[i%8],i]),flush=True)
+go(f,300,200)

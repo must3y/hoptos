@@ -56,8 +56,9 @@ const PLAY = 4, SEQ = [0, 1, 2, 4];
 let M = MAPS[0];
 const gi = (i, j) => HM[clamp(j, 0, N) * (N + 1) + clamp(i, 0, N)];
 function H(x, z) { const u = clamp((x / SZ + .5) * N, 0, N - .001), v = clamp((z / SZ + .5) * N, 0, N - .001), i = u | 0, j = v | 0, a = u - i, b = v - j, k = j * (N + 1) + i; return (HM[k] * (1 - a) + HM[k + 1] * a) * (1 - b) + (HM[k + N + 1] * (1 - a) + HM[k + N + 2] * a) * b }
-/* oyun alanının sınırı: açık haritada kare, zirvede daire */
-const hem = (x, z, k) => { if (!M.R) { const l = SZ * k; return [clamp(x, -l, l), clamp(z, -l, l)] } const q = hypot(x, z), l = M.R - (.435 - k) * 60; return q > l ? [x / q * l, z / q * l] : [x, z] };
+/* oyun alanının sınırı: açık haritada köşeleri yuvarlak kare, zirvede daire. Kayalık duvar sınırın hemen dışında başlar */
+const edge = (x, z) => max(abs(x), abs(z), hypot(x, z) * .9) / (SZ / 2);
+const hem = (x, z, k) => { const l = M.R ? M.R - (.435 - k) * 60 : SZ * (k - .035); if (!M.R) { x = clamp(x, -l, l); z = clamp(z, -l, l) } const q = hypot(x, z), m = M.R ? l : l / .9; return q > m ? [x / q * m, z / q * m] : [x, z] };
 const mask = (x, z, c) => AX[(clamp(round((z / SZ + .5) * N), 0, N) * (N + 1) + clamp(round((x / SZ + .5) * N), 0, N)) * 3 + c];
 const grad = (x, z) => [(H(x + .6, z) - H(x - .6, z)) / 1.2, (H(x, z + .6) - H(x, z - .6)) / 1.2];
 

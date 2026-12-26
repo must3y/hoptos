@@ -13,6 +13,7 @@
 - Tur türleri: yolculuk (`SEQ`: 3 harita + Zirve, `G.j`, `G.stage`) ve seçilen haritadan başlama (`G.full` false). Yolculuk kaydı `save.run`, her haritanın başında yazılır.
 - Zirve (`MAPS[4]`, `R` = yarıçap, `G.fin`): ufak yuvarlak alan, dev patron `devi` (`big`), sonra tur bitene kadar gece; kapı yok. Alan sınırı her yerde `hem()`. Buz Yaylası yolculukta yok, "Harita seç"te var.
 - Başlangıç zorluğu: `warm()` ilk haritada sürüyü yavaş büyütür. `tests/basla.py 1 8` acemi oyuncuyu taklit eder; hedef 3 dakikadan önce ölmemesi.
+- Harita sınırı: `edge(x,z)` ve `hem()`; kayalık duvar 0.835'te başlar, kamera da duvarın arkasına geçmez. Büyük değişiklikten sonra `tests/denetim.py 0 4` (bozukluk arar) ve `tests/zorluk.py 0 4 1` (harita harita zorluk) çalıştır; aynı anda koşmak için `PORT=8201` ver.
 - Her ekranın `.top` şeridinde sabit geri tuşu (`.gb`) var, yeni ekran eklersen onu da ekle (`tests/geri.py`).
 - `main` dalı GitHub Pages ile yayınlanır.
 - iPhone paketi: Capacitor 8 + Codemagic (`codemagic.yaml`). `python3 build.py --www` uygulamaya girecek dosyaları hazırlar, `tools/ios_ayar.py` Xcode projesini ayarlar (yalnız iPhone, yalnız yan ekran). `ios/` klasörü depoya girmez. Sürüm `package.json` içindeki "version".
