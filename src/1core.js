@@ -15,7 +15,8 @@ const store = () => { try { localStorage.setItem(KEY, JSON.stringify(save)) } ca
 
 /* ── Çizim motoru ── */
 const app = $('app'), ov = $('ov'), ox = ov.getContext('2d');
-const ren = new T.WebGLRenderer({ canvas: $('gl'), antialias: (devicePixelRatio || 1) < 2.5 && !(save.aq && save.aq.q < 1), powerPreference: 'high-performance' });
+/* önce iyi ayarla, olmazsa en sade ayarla dene */
+const ren = (() => { try { return new T.WebGLRenderer({ canvas: $('gl'), antialias: (devicePixelRatio || 1) < 2.5 && !(save.aq && save.aq.q < 1), powerPreference: 'high-performance' }) } catch { const c = $('gl').cloneNode(); $('gl').replaceWith(c); return new T.WebGLRenderer({ canvas: c, antialias: false }) } })();
 ren.shadowMap.enabled = true; ren.shadowMap.type = T.PCFShadowMap;
 const scene = new T.Scene(), cam = new T.PerspectiveCamera(60, 1, .2, 900);
 scene.fog = new T.Fog(0xffffff, 45, 210);

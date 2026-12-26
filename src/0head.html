@@ -141,4 +141,26 @@ h1{margin:0;font:400 clamp(58px,17.500cqw,120px)/.9 var(--big);color:var(--cream
 <div id="fade" style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;transition:opacity .4s"></div>
 <div id="load" class="scr" style="background:#4f9fe0;color:#fff;font:400 24px/1 var(--big)">Hazırlanıyor…</div>
 </div>
+<script>
+/* Oyun açılamazsa sessiz kalmasın: sebebi yükleme ekranına yaz (eski tarayıcılar için sade kod) */
+(function () {
+  var M = {
+    tr: ['Oyun açılamadı', 'Tarayıcın 3D görüntüyü desteklemiyor ya da kapalı. Başka bir tarayıcıyla (Chrome, Safari) dene.', 'Tarayıcın eski olabilir. Güncelle ya da başka bir tarayıcıyla dene.', 'Yavaş yükleniyor, bağlantını kontrol et.', 'Tekrar dene'],
+    en: ['The game could not start', '3D graphics are not supported or are turned off here. Try another browser (Chrome, Safari).', 'Your browser may be out of date. Update it or try another one.', 'Loading slowly, check your connection.', 'Try again'],
+    de: ['Das Spiel startet nicht', '3D-Grafik wird hier nicht unterstützt oder ist aus. Versuche einen anderen Browser (Chrome, Safari).', 'Dein Browser ist vielleicht veraltet. Aktualisiere ihn oder nutze einen anderen.', 'Lädt langsam, prüfe deine Verbindung.', 'Nochmal versuchen'],
+    es: ['El juego no pudo abrirse', 'Los gráficos 3D no son compatibles o están desactivados. Prueba otro navegador (Chrome, Safari).', 'Tu navegador puede estar desactualizado. Actualízalo o prueba otro.', 'Carga lenta, revisa tu conexión.', 'Reintentar'],
+    pt: ['O jogo não abriu', 'Gráficos 3D não são compatíveis ou estão desativados. Tente outro navegador (Chrome, Safari).', 'Seu navegador pode estar desatualizado. Atualize ou tente outro.', 'Carregando devagar, verifique sua conexão.', 'Tentar de novo']
+  }, t = M[(navigator.language || 'en').slice(0, 2).toLowerCase()] || M.en, done = false;
+  function say(h, d, c) {
+    var e = document.getElementById('load'); if (!e || done) return; done = true; e.textContent = '';
+    [[h, '400 24px/1.1 var(--big)'], [d, '700 16px/1.4 Rubik,sans-serif'], [c, '500 13px/1.3 Rubik,sans-serif']].forEach(function (q) { if (!q[0]) return; var n = document.createElement('div'); n.textContent = q[0]; n.style.font = q[1]; n.style.maxWidth = '520px'; n.style.textAlign = 'center'; n.style.textTransform = 'none'; e.appendChild(n) });
+    var b = document.createElement('button'); b.className = 'btn'; b.style.width = 'auto'; b.style.color = '#2a1836'; b.textContent = t[4]; b.onclick = function () { location.reload() }; e.appendChild(b)
+  }
+  function fail(m) { m = String(m || ''); say(t[0], /webgl/i.test(m) ? t[1] : t[2], m.slice(0, 160)) }
+  window.addEventListener('error', function (e) { if (e.message) fail(e.message) });
+  window.addEventListener('unhandledrejection', function (e) { fail(e.reason && e.reason.message || e.reason) });
+  if (!('noModule' in document.createElement('script'))) fail('');
+  setTimeout(function () { var e = document.getElementById('load'); if (e && !done) e.appendChild(Object.assign(document.createElement('small'), { textContent: t[3], style: 'font:500 15px/1.4 Rubik,sans-serif;text-transform:none' })) }, 12000)
+})();
+</script>
 <script type="module">
