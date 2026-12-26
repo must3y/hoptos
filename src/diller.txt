@@ -344,7 +344,6 @@ En iyi|Best|Bestwert|Mejor|Melhor
 En yakın ödül|Next reward|Nächste Belohnung|Próxima recompensa|Próxima recompensa
 Gece|Night|Nacht|Noche|Noite
 Gece baskını!|Night raid!|Nachtsturm!|¡Asalto nocturno!|Ataque noturno!
-Geceye devam|Continue into the night|Weiter in die Nacht|Seguir en la noche|Seguir pela noite
 Gezgin satıcı|Travelling merchant|Fahrender Händler|Mercader viajero|Mercador viajante
 Görev tamam|Quest done|Aufgabe erledigt|Misión cumplida|Missão cumprida
 Görüntü kalitesi|Graphics|Grafik|Gráficos|Gráficos
@@ -408,7 +407,6 @@ sn|s|s|s|s
 Hızı göster (FPS)|Show FPS|FPS anzeigen|Mostrar FPS|Mostrar FPS
 Tarayıcın ekran kartını kullanmıyor, oyun bu yüzden kasar. Tarayıcı ayarlarından donanım hızlandırmayı aç.|Your browser is not using the graphics card, so the game will stutter. Turn on hardware acceleration in your browser settings.|Dein Browser nutzt die Grafikkarte nicht, daher ruckelt das Spiel. Schalte die Hardwarebeschleunigung in den Browsereinstellungen ein.|Tu navegador no usa la tarjeta gráfica y el juego irá a tirones. Activa la aceleración por hardware en los ajustes del navegador.|Seu navegador não usa a placa de vídeo, por isso o jogo trava. Ative a aceleração de hardware nas configurações do navegador.
 Yolculuk|Journey|Reise|Viaje|Jornada
-Tek harita|Single map|Eine Karte|Un mapa|Um mapa
 Harita {0}/{1}|Map {0}/{1}|Karte {0}/{1}|Mapa {0}/{1}|Mapa {0}/{1}
 Yolculuk tamam!|Journey complete!|Reise geschafft!|¡Viaje completado!|Jornada completa!
 Patron ödülü|Boss reward|Bossbelohnung|Premio del jefe|Prêmio do chefe
@@ -417,3 +415,12 @@ Geçit|Portal|Portal|Portal|Portal
 Yolculukta 3. haritaya ulaş|Reach map 3 on a journey|Erreiche Karte 3 auf einer Reise|Llega al mapa 3 en un viaje|Chegue ao mapa 3 em uma jornada
 Yolculuğu bitir|Finish the journey|Schließe die Reise ab|Completa el viaje|Complete a jornada
 Hazırlanıyor…|Loading…|Lädt…|Cargando…|Carregando…
+Harita seç|Pick a map|Karte wählen|Elegir mapa|Escolher mapa
+Çekirge|Grasshopper|Heuschrecke|Saltamontes|Gafanhoto
+Zıplama gücü|Jump power|Sprungkraft|Fuerza de salto|Força do pulo
+Havada +1 zıplama|+1 jump in mid-air|+1 Sprung in der Luft|+1 salto en el aire|+1 pulo no ar
+Geçit açık|The portal is open|Das Portal ist offen|El portal está abierto|O portal está aberto
+Hazır olunca gir, sonraki harita açılır|Enter when ready to reach the next map|Geh hinein, wenn du bereit für die nächste Karte bist|Entra cuando quieras para ir al siguiente mapa|Entre quando quiser para ir ao próximo mapa
+Hazır olunca gir, turu zaferle bitir|Enter when ready to finish with a win|Geh hinein, um mit einem Sieg zu enden|Entra cuando quieras para terminar con victoria|Entre quando quiser para terminar com vitória
+İstediğin an geçide gir|Enter the portal whenever you like|Geh ins Portal, wann du willst|Entra en el portal cuando quieras|Entre no portal quando quiser
+Gecede {0} dayandın|You lasted {0} in the night|Du hast {0} in der Nacht überlebt|Aguantaste {0} en la noche|Você aguentou {0} na noite
