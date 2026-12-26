@@ -1,9 +1,11 @@
 """App Store sayfasını store/metin.json ve store/iphone69 görüntüleriyle doldurur. Codemagic'te çalışır.
 Yalnızca taslak sürümü düzenler; incelemeye göndermez. Anahtar bilgileri Codemagic'in verdiği ortam değişkenlerinden gelir."""
+import base64
 import hashlib
 import io
 import json
 import os
+import re
 import sys
 import time
 from pathlib import Path
@@ -23,10 +25,25 @@ EDIT = {"PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_RE
 problems = []
 
 
+def private_key():
+    """Codemagic anahtarı düz metin, "@file:yol", "@env:AD", kaçışlı satır ya da yalnız gövde olarak verebilir."""
+    k = os.environ["APP_STORE_CONNECT_PRIVATE_KEY"].strip().strip("\"'")
+    if k.startswith("@file:"):
+        k = Path(k[6:]).expanduser().read_text("utf-8")
+    elif k.startswith("@env:"):
+        k = os.environ[k[5:]]
+    k = k.replace("\\n", "\n").replace("\r", "").strip()
+    raw = "".join(re.sub(r"-----[A-Z ]+-----", "", k).split())
+    if not raw.startswith("M"):  # gövde bir kez daha base64 ile sarılmışsa aç
+        inner = base64.b64decode(raw).decode("utf-8", "ignore")
+        raw = "".join(re.sub(r"-----[A-Z ]+-----", "", inner).split())
+    return "-----BEGIN PRIVATE KEY-----\n" + "\n".join(raw[i:i + 64] for i in range(0, len(raw), 64)) + "\n-----END PRIVATE KEY-----\n"
+
+
 def token():
     now = int(time.time())
     return jwt.encode({"iss": os.environ["APP_STORE_CONNECT_ISSUER_ID"], "iat": now, "exp": now + 900, "aud": "appstoreconnect-v1"},
-                      os.environ["APP_STORE_CONNECT_PRIVATE_KEY"], algorithm="ES256",
+                      private_key(), algorithm="ES256",
                       headers={"kid": os.environ["APP_STORE_CONNECT_KEY_IDENTIFIER"]})
 
 
@@ -69,7 +86,15 @@ def upsert(kind, have, loc, attributes, parent):
     if loc in have:
         call("PATCH", f"/{kind}/{have[loc]}", body(kind, attributes, have[loc]))
         return have[loc]
-    return call("POST", f"/{kind}", body(kind, {"locale": loc, **attributes}, **parent))["data"]["id"]
+    try:
+        return call("POST", f"/{kind}", body(kind, {"locale": loc, **attributes}, **parent))["data"]["id"]
+    except RuntimeError:  # Apple dili kendisi açmış olabilir: listeyi yenile, varsa güncelle
+        (rel, (ptype, pid)), = parent.items()
+        now = {x["attributes"]["locale"]: x["id"] for x in call("GET", f"/{ptype}/{pid}/{kind}", params={"limit": 50})["data"]}
+        if loc not in now:
+            raise
+        call("PATCH", f"/{kind}/{now[loc]}", body(kind, attributes, now[loc]))
+        return now[loc]
 
 
 def shots(loc_id, lang):
