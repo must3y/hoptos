@@ -405,4 +405,6 @@ Zafer!|Victory!|Sieg!|¡Victoria!|Vitória!
 Kırmızı halkanın üstünden hopla|Hop over the red ring|Hüpfe über den roten Ring|Salta sobre el anillo rojo|Pule o anel vermelho
 Günün turu tamam|Daily run complete|Tagesrunde geschafft|Partida diaria superada|Partida do dia concluída
 sn|s|s|s|s
+Hızı göster (FPS)|Show FPS|FPS anzeigen|Mostrar FPS|Mostrar FPS
+Tarayıcın ekran kartını kullanmıyor, oyun bu yüzden kasar. Tarayıcı ayarlarından donanım hızlandırmayı aç.|Your browser is not using the graphics card, so the game will stutter. Turn on hardware acceleration in your browser settings.|Dein Browser nutzt die Grafikkarte nicht, daher ruckelt das Spiel. Schalte die Hardwarebeschleunigung in den Browsereinstellungen ein.|Tu navegador no usa la tarjeta gráfica y el juego irá a tirones. Activa la aceleración por hardware en los ajustes del navegador.|Seu navegador não usa a placa de vídeo, por isso o jogo trava. Ative a aceleração de hardware nas configurações do navegador.
 Hazırlanıyor…|Loading…|Lädt…|Cargando…|Carregando…
