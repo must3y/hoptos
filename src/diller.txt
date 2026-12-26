@@ -1,0 +1,408 @@
+Boynuz Savuruşu|Horn Swing|Hornschwung|Golpe de cuernos|Golpe de chifre
+Önündekileri geniş bir yayla biçer.|Cuts down foes in a wide arc.|Mäht Gegner in weitem Bogen nieder.|Barre a los enemigos en un arco amplio.|Varre inimigos em um arco amplo.
+Koçbaşı|Battering Ram|Rammbock|Ariete|Aríete
+Tam tur savurur, iki kat iter.|Full spin with double knockback.|Volle Drehung, doppelter Rückstoß.|Giro completo, empuja el doble.|Giro completo, empurra o dobro.
+Davul|Drum|Trommel|Tambor|Tambor
+Her vuruşta çevreye ses dalgası yayar.|Every beat sends out a shockwave.|Jeder Schlag löst eine Schallwelle aus.|Cada golpe lanza una onda sonora.|Cada batida solta uma onda sonora.
+Gök Gürültüsü|Thunder Drums|Donnertrommeln|Tambores del trueno|Tambores do trovão
+Art arda üç dalga.|Three waves in a row.|Drei Wellen nacheinander.|Tres ondas seguidas.|Três ondas seguidas.
+Deli Yumak|Crazy Yarn|Irres Wollknäuel|Ovillo loco|Novelo maluco
+Düşmandan düşmana seken yün yumağı.|A yarn ball that bounces between foes.|Ein Wollknäuel, das zwischen Gegnern springt.|Un ovillo que rebota entre enemigos.|Um novelo que quica entre inimigos.
+Dev Yumak|Giant Yarn|Riesenknäuel|Ovillo gigante|Novelo gigante
+Kocaman olur, iki kat seker.|Huge, with twice the bounces.|Riesig, springt doppelt so oft.|Enorme, rebota el doble.|Enorme, quica o dobro.
+Tüy Oku|Feather Darts|Federpfeile|Dardos de pluma|Dardos de pena
+Yelpaze gibi keskin tüyler atar.|Throws a fan of sharp feathers.|Wirft einen Fächer scharfer Federn.|Lanza un abanico de plumas afiladas.|Lança um leque de penas afiadas.
+Turna Katarı|Feather Storm|Federsturm|Tormenta de plumas|Tempestade de penas
+Her yöne tüy yağar.|Feathers fly in every direction.|Federn fliegen in alle Richtungen.|Plumas en todas direcciones.|Penas em todas as direções.
+Testi Bombası|Jug Bomb|Krugbombe|Bomba de barro|Bomba de barro
+Sürünün ortasına patlayan testi atar.|Lobs an exploding jug into the crowd.|Wirft einen explosiven Krug in die Menge.|Lanza una vasija explosiva a la horda.|Joga um jarro explosivo na horda.
+Barut Küpü|Powder Jar|Pulverkrug|Vasija de pólvora|Jarro de pólvora
+Patlayınca üç parçaya bölünür.|Splits into three when it blows.|Teilt sich beim Knall in drei.|Se divide en tres al estallar.|Divide-se em três ao explodir.
+Göz Taşı|Eye Stone|Augenstein|Piedra ojo|Pedra-olho
+Hedefini kendi bulan taş.|A stone that finds its own target.|Ein Stein, der sein Ziel selbst findet.|Una piedra que busca su objetivo.|Uma pedra que acha o próprio alvo.
+Buz Bakış|Frozen Stare|Eisblick|Mirada helada|Olhar gelado
+Çarptığı düşmanı dondurur.|Freezes what it hits.|Friert Getroffene ein.|Congela lo que golpea.|Congela quem atinge.
+Kor İzi|Ember Trail|Glutspur|Rastro de brasas|Rastro de brasas
+Koştuğun yolda ateş bırakırsın.|Leave fire wherever you run.|Du hinterlässt beim Laufen Feuer.|Dejas fuego por donde corres.|Deixa fogo por onde você corre.
+Yangın Yolu|Wildfire Road|Feuerstraße|Camino en llamas|Estrada em chamas
+Alevler iki kat geniş.|Flames twice as wide.|Doppelt so breite Flammen.|Llamas el doble de anchas.|Chamas com o dobro da largura.
+Uçan Halı|Flying Carpet|Fliegender Teppich|Alfombra voladora|Tapete voador
+Sürünün içinden geçip herkesi savurur.|Sweeps through the horde and flings everyone.|Fegt durch die Horde und schleudert alle weg.|Atraviesa la horda y lanza a todos.|Atravessa a horda e arremessa todos.
+Saray Halısı|Royal Carpet|Königsteppich|Alfombra real|Tapete real
+Gidip geri döner.|Flies out and comes back.|Fliegt hin und zurück.|Va y vuelve.|Vai e volta.
+Havai Fişek|Fireworks|Feuerwerk|Fuegos artificiales|Fogos de artifício
+Göğe çıkar, hedefe dalıp patlar.|Shoots up, dives and explodes.|Steigt auf, stürzt herab und explodiert.|Sube, cae en picado y explota.|Sobe, mergulha e explode.
+Büyük Final|Grand Finale|Großes Finale|Gran final|Grande final
+Her fişek iki kez patlar.|Every rocket explodes twice.|Jede Rakete explodiert zweimal.|Cada cohete explota dos veces.|Cada foguete explode duas vezes.
+Topaç|Spinning Top|Kreisel|Peonza|Pião
+Kendi başına dolaşıp çarpan topaç.|Roams on its own and smashes foes.|Kreist umher und rammt Gegner.|Va por libre golpeando enemigos.|Anda sozinho batendo nos inimigos.
+Kasırga Topaç|Twister Top|Wirbelkreisel|Peonza ciclón|Pião furacão
+Düşmanları kendine çeker.|Pulls enemies in.|Zieht Gegner an.|Atrae a los enemigos.|Puxa os inimigos.
+Arı Kovanı|Beehive|Bienenstock|Colmena|Colmeia
+Yanından ayrılmayan kızgın arılar.|Angry bees that never leave your side.|Wütende Bienen an deiner Seite.|Abejas furiosas siempre a tu lado.|Abelhas furiosas sempre ao seu lado.
+Kraliçe|Queen Bee|Bienenkönigin|Abeja reina|Abelha rainha
+Arı sayısı ve hızı iki katı.|Twice the bees, twice the speed.|Doppelt so viele, doppelt so schnell.|El doble de abejas y velocidad.|O dobro de abelhas e velocidade.
+Yıldırım Çanı|Lightning Bell|Blitzglocke|Campana del rayo|Sino do raio
+Düşmandan düşmana atlayan yıldırım.|Lightning that jumps from foe to foe.|Blitze springen von Gegner zu Gegner.|Un rayo que salta entre enemigos.|Um raio que salta entre inimigos.
+Gök Çanı|Sky Bell|Himmelsglocke|Campana celeste|Sino celeste
+Zincirin sonu da çakar.|The chain ends with a blast.|Die Kette endet mit einem Knall.|La cadena acaba en explosión.|A corrente termina em explosão.
+Buz Şişesi|Ice Flask|Eisflasche|Frasco de hielo|Frasco de gelo
+Yere saçılır, üstünden geçen yavaşlar ve üşür.|Splashes the ground, slowing and chilling foes.|Bedeckt den Boden, bremst und kühlt Gegner.|Salpica el suelo, frena y enfría.|Espalha no chão, deixa lento e gela.
+Kutup Soğuğu|Polar Chill|Polarkälte|Frío polar|Frio polar
+Üstünden geçenler donar.|Foes who cross it freeze.|Wer darüberläuft, gefriert.|Quien lo pisa se congela.|Quem pisa congela.
+Arbalet|Crossbow|Armbrust|Ballesta|Besta
+Uzaktaki düşmana delip geçen oklar atar.|Piercing bolts at distant foes.|Durchschlagende Bolzen auf ferne Gegner.|Virotes que atraviesan a lo lejos.|Virotes que atravessam ao longe.
+Yaylım Ateşi|Volley|Salve|Ráfaga|Rajada
+Oklar art arda üç kez çıkar.|Fires three times in a row.|Feuert dreimal hintereinander.|Dispara tres veces seguidas.|Dispara três vezes seguidas.
+Güneş Aynası|Sun Mirror|Sonnenspiegel|Espejo solar|Espelho solar
+Işın demeti sürüyü boydan boya yakar.|A beam that burns right through the horde.|Ein Strahl brennt sich durch die Horde.|Un rayo que quema toda la horda.|Um raio que queima a horda inteira.
+Öğle Güneşi|High Noon|Mittagssonne|Sol de mediodía|Sol do meio-dia
+Işın uzar ve tutuşturur.|A longer beam that ignites.|Längerer Strahl, der entzündet.|Rayo más largo que prende fuego.|Raio mais longo que incendeia.
+Kaya Dikeni|Rock Spikes|Felsstacheln|Púas de roca|Espinhos de rocha
+Önünde yerden sivri kayalar fışkırır.|Sharp rocks burst from the ground.|Spitze Felsen schießen aus dem Boden.|Brotan rocas afiladas del suelo.|Rochas afiadas brotam do chão.
+Dağ Sırtı|Mountain Ridge|Bergkamm|Cordillera|Cordilheira
+Dikenler iki kat büyük.|Spikes twice the size.|Doppelt so große Stacheln.|Púas el doble de grandes.|Espinhos com o dobro do tamanho.
+Avcı Şahin|Hunting Hawk|Jagdfalke|Halcón cazador|Falcão caçador
+En güçlü düşmanın üstüne pike yapar.|Dives at the strongest foe.|Stürzt sich auf den stärksten Gegner.|Cae en picado sobre el más fuerte.|Mergulha no inimigo mais forte.
+Çift Başlı Şahin|Twin-Headed Hawk|Zweiköpfiger Falke|Halcón bicéfalo|Falcão de duas cabeças
+Pike çevredekileri de vurur.|The dive hits everyone nearby.|Der Sturzflug trifft auch Umstehende.|El picado golpea alrededor.|O mergulho atinge quem está perto.
+Pervane|Windmill|Windrad|Molino|Cata-vento
+Değirmen kanatları çevrende döner.|Mill blades spin around you.|Mühlenflügel kreisen um dich.|Aspas que giran a tu alrededor.|Pás de moinho giram ao seu redor.
+Koca Değirmen|Great Windmill|Große Windmühle|Gran molino|Grande moinho
+Kanatlar uzar, hızlanır.|Longer, faster blades.|Längere, schnellere Flügel.|Aspas más largas y rápidas.|Pás mais longas e rápidas.
+Koçboynuzu|Ram's Horn|Widderhorn|Cuerno|Chifre
+Hasar|Damage|Schaden|Daño|Dano
+Hasat|Harvest|Ernte|Cosecha|Colheita
+Deneyim|XP|EP|EXP|EXP
+Kurt İzi|Wolf Track|Wolfsspur|Huella de lobo|Pegada de lobo
+Koşu hızı|Move speed|Lauftempo|Velocidad|Velocidade
+Akrep|Scorpion|Skorpion|Escorpión|Escorpião
+Kritik şansı|Crit chance|Kritische Chance|Prob. crítica|Chance crítica
+Göz|Eye|Auge|Ojo|Olho
+Zırh|Armor|Rüstung|Armadura|Armadura
+Nehir|River|Fluss|Río|Rio
+Can yenileme|Regeneration|Regeneration|Regeneración|Regeneração
+Hayat Ağacı|Tree of Life|Lebensbaum|Árbol de la vida|Árvore da vida
+En fazla can|Max health|Max. Leben|Vida máxima|Vida máxima
+Yıldız|Star|Stern|Estrella|Estrela
+Şans|Luck|Glück|Suerte|Sorte
+Diken|Thorn|Dorn|Espina|Espinho
+Atış adedi|Projectiles|Geschosse|Proyectiles|Projéteis
+Çengel|Hook|Haken|Gancho|Gancho
+Toplama ve altın|Pickup and gold|Sammeln und Gold|Recogida y oro|Coleta e ouro
+Örgü|Braid|Zopf|Trenza|Trança
+Alan ve süre|Area and duration|Fläche und Dauer|Área y duración|Área e duração
+Zincir|Chain|Kette|Cadena|Corrente
+Tos gücü|Toss power|Rammkraft|Fuerza de topetazo|Força da marrada
+Kuş|Bird|Vogel|Pájaro|Pássaro
+Zıplama ve havada hasar|Jump and air damage|Sprung und Luftschaden|Salto y daño aéreo|Salto e dano aéreo
+Ejder|Dragon|Drache|Dragón|Dragão
+Saldırı hızı|Attack speed|Angriffstempo|Vel. de ataque|Vel. de ataque
+Halka Çörek|Seed Bagel|Sesamring|Rosca de sésamo|Rosca de gergelim
+En fazla can +20|Max health +20|Max. Leben +20|Vida máxima +20|Vida máxima +20
+Hızlı Bot|Quick Boots|Schnelle Stiefel|Botas veloces|Botas velozes
+Koşu hızı +7%|Move speed +7%|Lauftempo +7%|Velocidad +7%|Velocidade +7%
+Cam Göz|Glass Eye|Glasauge|Ojo de cristal|Olho de vidro
+Kritik şansı +6%|Crit chance +6%|Kritische Chance +6%|Prob. crítica +6%|Chance crítica +6%
+Terazi|Scales|Waage|Balanza|Balança
+Altın +20%|Gold +20%|Gold +20%|Oro +20%|Ouro +20%
+Dikenli Tasma|Spiked Collar|Stachelhalsband|Collar de púas|Coleira de espinhos
+Sana vuran hasar yer|Attackers take damage|Angreifer erleiden Schaden|Quien te golpea recibe daño|Quem te atinge sofre dano
+Tokmak|Mallet|Holzhammer|Mazo|Marreta
+Tos hasarı +35%|Toss damage +35%|Rammschaden +35%|Daño de topetazo +35%|Dano da marrada +35%
+Acı Biber|Hot Pepper|Chilischote|Chile picante|Pimenta ardida
+Vuruşlar yakabilir|Hits may burn|Treffer können brennen|Los golpes pueden quemar|Golpes podem queimar
+Kar Topu|Snowball|Schneeball|Bola de nieve|Bola de neve
+Vuruşlar dondurabilir|Hits may freeze|Treffer können einfrieren|Los golpes pueden congelar|Golpes podem congelar
+Nar|Pomegranate|Granatapfel|Granada|Romã
+Bazen vuruşlar can verir|Hits sometimes heal you|Treffer heilen manchmal|A veces los golpes curan|Golpes às vezes curam
+Çelik Yay|Steel Spring|Stahlfeder|Muelle de acero|Mola de aço
+Tos 15% hızlı dolar|Toss recharges 15% faster|Rammen lädt 15% schneller|Topetazo carga 15% antes|Marrada recarrega 15% mais rápido
+Hançer|Dagger|Dolch|Daga|Adaga
+Büyük düşmana +25% hasar|+25% damage to big foes|+25% Schaden an Großen|+25% daño a los grandes|+25% de dano nos grandes
+Zil|Desk Bell|Klingel|Timbre|Campainha
+Her 14 vuruşta yıldırım|Lightning every 14 hits|Blitz alle 14 Treffer|Rayo cada 14 golpes|Raio a cada 14 golpes
+Lale|Tulip|Tulpe|Tulipán|Tulipa
+Canın doluyken +15% hasar|+15% damage at full health|+15% Schaden bei vollem Leben|+15% daño con vida llena|+15% de dano com vida cheia
+Sıcak Kahve|Hot Coffee|Heißer Kaffee|Café caliente|Café quente
+Seviye atlayınca can dolar|Heal when you level up|Heilt beim Levelaufstieg|Cura al subir de nivel|Cura ao subir de nível
+Şemsiye|Umbrella|Regenschirm|Paraguas|Guarda-chuva
+Zıplamayı basılı tut, süzül|Hold jump to glide|Sprung halten zum Gleiten|Mantén saltar para planear|Segure o pulo para planar
+Kum Saati|Hourglass|Sanduhr|Reloj de arena|Ampulheta
+İksirler 50% uzun sürer|Potions last 50% longer|Tränke halten 50% länger|Las pociones duran 50% más|Poções duram 50% mais
+Altın Diş|Gold Tooth|Goldzahn|Diente de oro|Dente de ouro
+Üstündeki altın hasarını artırır|Carried gold boosts damage|Getragenes Gold erhöht Schaden|El oro que llevas da más daño|O ouro que você leva dá mais dano
+Çıngırak|Jingle Bell|Schelle|Cascabel|Guizo
+Koca düşman sandık bırakabilir|Giants may drop a chest|Riesen lassen evtl. Truhen fallen|Los gigantes pueden soltar cofres|Gigantes podem soltar baús
+Yağ Lambası|Oil Lamp|Öllampe|Lámpara de aceite|Lamparina
+Kritikler 40% daha sert|Crits hit 40% harder|Krits treffen 40% härter|Críticos 40% más fuertes|Críticos 40% mais fortes
+Düdük|Whistle|Pfeife|Silbato|Apito
+Tosun sonunda patlama|Toss ends with a blast|Rammen endet mit Explosion|El topetazo acaba en explosión|A marrada termina em explosão
+Kuş Kanadı|Bird Wing|Vogelflügel|Ala de pájaro|Asa de pássaro
+Havada bir kez daha zıpla|One more jump in mid-air|Ein Sprung mehr in der Luft|Un salto más en el aire|Mais um pulo no ar
+Mıknatıs|Magnet|Magnet|Imán|Ímã
+Ara sıra tüm deneyimi çeker|Pulls in all XP now and then|Zieht ab und zu alle EP an|A veces atrae toda la EXP|Às vezes puxa toda a EXP
+Barut Kesesi|Powder Pouch|Pulverbeutel|Bolsa de pólvora|Bolsa de pólvora
+Devrilenler patlayabilir|Defeated foes may explode|Besiegte können explodieren|Los caídos pueden explotar|Derrotados podem explodir
+Bakır Kalkan|Copper Shield|Kupferschild|Escudo de cobre|Escudo de cobre
+10 saniyede bir vuruşu yutar|Absorbs a hit every 10 seconds|Schluckt alle 10 Sek. einen Treffer|Absorbe un golpe cada 10 s|Absorve um golpe a cada 10 s
+Çifte Boynuz|Double Horns|Doppelhörner|Cuernos dobles|Chifres duplos
+Bir tos hakkı daha|One extra toss charge|Eine Rammladung mehr|Una carga de topetazo más|Mais uma carga de marrada
+Keçi|Goat|Ziege|Cabra|Bode
+Tos hasarı her seviyede artar.|Toss damage grows every level.|Rammschaden steigt mit jedem Level.|El topetazo mejora en cada nivel.|A marrada melhora a cada nível.
+Köpek|Dog|Hund|Perro|Cachorro
+Kalın postu her 5 seviyede zırh kazanır.|Gains armor every 5 levels.|Erhält alle 5 Level Rüstung.|Gana armadura cada 5 niveles.|Ganha armadura a cada 5 níveis.
+Kedi|Cat|Katze|Gato|Gato
+İki kez zıplar, kritiği yüksektir.|Double jumps and crits often.|Doppelsprung und viele Krits.|Doble salto y muchos críticos.|Pulo duplo e muitos críticos.
+Leylek|Stork|Storch|Cigüeña|Cegonha
+Zıplamayı basılı tutunca süzülür.|Hold jump to glide.|Hält man Sprung, gleitet er.|Planea al mantener el salto.|Plana ao segurar o pulo.
+Kaplumbağa|Turtle|Schildkröte|Tortuga|Tartaruga
+Kabuğuyla uzun tos atar, ağırdır.|Long shell toss, but heavy.|Langer Panzerstoß, aber schwer.|Topetazo largo, pero pesado.|Marrada longa, mas pesado.
+Horoz|Rooster|Hahn|Gallo|Galo
+Çabuk öğrenir, deneyimi yüksektir.|Learns fast, earns more XP.|Lernt schnell, bekommt mehr EP.|Aprende rápido, gana más EXP.|Aprende rápido, ganha mais EXP.
+Deve|Camel|Kamel|Camello|Camelo
+Çok altın bulur, sandıkları ucuza açar.|Finds more gold, opens chests cheaper.|Findet mehr Gold, Truhen kosten weniger.|Más oro y cofres más baratos.|Mais ouro e baús mais baratos.
+Ayı|Bear|Bär|Oso|Urso
+Canı kendi kendine hızla dolar.|Heals quickly on its own.|Heilt sich schnell von selbst.|Se cura rápido por sí solo.|Cura-se rápido sozinho.
+Balon Vadisi|Balloon Valley|Ballontal|Valle de globos|Vale dos balões
+Turkuaz Teraslar|Turquoise Terraces|Türkis­terrassen|Terrazas turquesa|Terraços turquesa
+Kor Dağı|Ember Peak|Glutberg|Pico de brasas|Pico das brasas
+Buz Yaylası|Frost Plateau|Frost­hochland|Meseta helada|Planalto gelado
+Kolay|Easy|Leicht|Fácil|Fácil
+Normal|Normal|Normal|Normal|Normal
+Zor|Hard|Schwer|Difícil|Difícil
+Sıradan|Common|Gewöhnlich|Común|Comum
+Nadir|Rare|Selten|Raro|Raro
+Epik|Epic|Episch|Épico|Épico
+Efsane|Legendary|Legendär|Legendario|Lendário
+Bekleme|Cooldown|Abklingzeit|Espera|Recarga
+Adet|Count|Anzahl|Cantidad|Quantidade
+Alan|Area|Fläche|Área|Área
+Süre|Duration|Dauer|Duración|Duração
+Sekme|Hits|Treffer|Golpes|Golpes
+Toplama|Pickup range|Sammelweite|Recogida|Coleta
+Tos hasarı|Toss damage|Rammschaden|Daño de topetazo|Dano da marrada
+Sağlam Kürk|Tough Fur|Dickes Fell|Pelaje duro|Pelo grosso
+En fazla can +8|Max health +8|Max. Leben +8|Vida máxima +8|Vida máxima +8
+Sivri Boynuz|Sharp Horns|Spitze Hörner|Cuernos afilados|Chifres afiados
+Hasar +4%|Damage +4%|Schaden +4%|Daño +4%|Dano +4%
+Hafif Ayak|Light Feet|Leichte Füße|Pies ligeros|Pés leves
+Koşu hızı +2%|Move speed +2%|Lauftempo +2%|Velocidad +2%|Velocidade +2%
+Sert Kafa|Hard Head|Harter Kopf|Cabeza dura|Cabeça dura
+Tos hasarı +12%|Toss damage +12%|Rammschaden +12%|Daño de topetazo +12%|Dano da marrada +12%
+Açıkgöz|Quick Learner|Schnelllerner|Aprendiz veloz|Aprendiz veloz
+Deneyim +4%|XP +4%|EP +4%|EXP +4%|EXP +4%
+Bol Kese|Big Purse|Volle Börse|Bolsa llena|Bolsa cheia
+Altın +8%|Gold +8%|Gold +8%|Oro +8%|Ouro +8%
+Kart Değiştirme|Reroll|Neu mischen|Cambiar cartas|Trocar cartas
+Her tur +1 hak|+1 use per run|+1 pro Runde|+1 uso por partida|+1 uso por partida
+İkinci Can|Second Life|Zweites Leben|Segunda vida|Segunda vida
+Turda bir kez kalkarsın|Revive once per run|Einmal pro Runde wiederbelebt|Revives una vez por partida|Revive uma vez por partida
+300 düşman devir|Defeat 300 foes|Besiege 300 Gegner|Derrota 300 enemigos|Derrote 300 inimigos
+Balon Vadisi patronunu devir|Beat the Balloon Valley boss|Besiege den Boss im Ballontal|Vence al jefe del Valle de globos|Vença o chefe do Vale dos balões
+Turkuaz Teraslar patronunu devir|Beat the Turquoise Terraces boss|Besiege den Boss der Türkisterrassen|Vence al jefe de Terrazas turquesa|Vença o chefe dos Terraços turquesa
+Tosla 400 düşman uçur|Toss 400 foes|Ramme 400 Gegner weg|Lanza a 400 enemigos|Arremesse 400 inimigos
+8 kez bacadan fırla|Launch from vents 8 times|Nutze 8-mal einen Luftschacht|Usa las chimeneas 8 veces|Use as chaminés 8 vezes
+2 davul meydan okumasını kazan|Win 2 drum challenges|Gewinne 2 Trommelproben|Gana 2 retos del tambor|Vença 2 desafios do tambor
+Bir turda 10. seviyeye çık|Reach level 10 in a run|Erreiche Level 10 in einer Runde|Llega al nivel 10 en una partida|Chegue ao nível 10 em uma partida
+5 sandık aç|Open 5 chests|Öffne 5 Truhen|Abre 5 cofres|Abra 5 baús
+60 küp kır|Break 60 pots|Zerbrich 60 Krüge|Rompe 60 vasijas|Quebre 60 vasos
+8 koca düşman devir|Defeat 8 giants|Besiege 8 Riesen|Derrota 8 gigantes|Derrote 8 gigantes
+Bir turda 20. seviyeye çık|Reach level 20 in a run|Erreiche Level 20 in einer Runde|Llega al nivel 20 en una partida|Chegue ao nível 20 em uma partida
+5000 düşman devir|Defeat 5000 foes|Besiege 5000 Gegner|Derrota 5000 enemigos|Derrote 5000 inimigos
+Bacadan 4 kez fırla|Launch from vents 4 times|Nutze 4-mal einen Luftschacht|Usa las chimeneas 4 veces|Use as chaminés 4 vezes
+Kor Dağı patronunu devir|Beat the Ember Peak boss|Besiege den Boss am Glutberg|Vence al jefe del Pico de brasas|Vença o chefe do Pico das brasas
+8 dilek tut|Make 8 wishes|Wünsche dir 8-mal etwas|Pide 8 deseos|Faça 8 pedidos
+15 sandık aç|Open 15 chests|Öffne 15 Truhen|Abre 15 cofres|Abra 15 baús
+Bir turda 26. seviyeye çık|Reach level 26 in a run|Erreiche Level 26 in einer Runde|Llega al nivel 26 en una partida|Chegue ao nível 26 em uma partida
+Bir silahı süper silaha çevir|Turn a weapon into a super weapon|Mach eine Waffe zur Superwaffe|Convierte un arma en superarma|Transforme uma arma em superarma
+Hiç durmadan 6 kez hopla|Chain 6 hops without stopping|Hüpfe 6-mal ohne Pause|Encadena 6 saltos sin parar|Encadeie 6 pulos sem parar
+2 patron devir|Beat 2 bosses|Besiege 2 Bosse|Vence a 2 jefes|Vença 2 chefes
+10 görev bitir|Finish 10 quests|Schließe 10 Aufgaben ab|Completa 10 misiones|Complete 10 missões
+Bir turda 25. seviyeye çık|Reach level 25 in a run|Erreiche Level 25 in einer Runde|Llega al nivel 25 en una partida|Chegue ao nível 25 em uma partida
+40 sandık aç|Open 40 chests|Öffne 40 Truhen|Abre 40 cofres|Abra 40 baús
+4 patron devir|Beat 4 bosses|Besiege 4 Bosse|Vence a 4 jefes|Vença 4 chefes
+6 iksir iç|Drink 6 potions|Trinke 6 Tränke|Bebe 6 pociones|Beba 6 poções
+12 koca düşman devir|Defeat 12 giants|Besiege 12 Riesen|Derrota 12 gigantes|Derrote 12 gigantes
+Bir sınav kazan|Win a trial|Gewinne eine Prüfung|Gana una prueba|Vença uma provação
+Tosla 1500 düşman uçur|Toss 1500 foes|Ramme 1500 Gegner weg|Lanza a 1500 enemigos|Arremesse 1500 inimigos
+Buz Yaylası patronunu devir|Beat the Frost Plateau boss|Besiege den Boss im Frosthochland|Vence al jefe de la Meseta helada|Vença o chefe do Planalto gelado
+Tosla 800 düşman uçur|Toss 800 foes|Ramme 800 Gegner weg|Lanza a 800 enemigos|Arremesse 800 inimigos
+15 kez bacadan fırla|Launch from vents 15 times|Nutze 15-mal einen Luftschacht|Usa las chimeneas 15 veces|Use as chaminés 15 vezes
+Günün turunu kazan|Win a daily run|Gewinne eine Tagesrunde|Gana la partida diaria|Vença a partida do dia
+5 farklı sınav kazan|Win 5 different trials|Gewinne 5 verschiedene Prüfungen|Gana 5 pruebas distintas|Vença 5 provações diferentes
+Bir turda 3000 düşman devir|Defeat 3000 foes in a run|Besiege 3000 Gegner in einer Runde|Derrota 3000 enemigos en una partida|Derrote 3000 inimigos em uma partida
+Normal zorlukta patron devir|Beat a boss on Normal|Besiege einen Boss auf Normal|Vence a un jefe en Normal|Vença um chefe no Normal
+Zor zorlukta patron devir|Beat a boss on Hard|Besiege einen Boss auf Schwer|Vence a un jefe en Difícil|Vença um chefe no Difícil
+30000 düşman devir|Defeat 30000 foes|Besiege 30000 Gegner|Derrota 30000 enemigos|Derrote 30000 inimigos
+Gece baskınında 2 dakika dayan|Survive 2 minutes of the night raid|Überlebe 2 Minuten Nachtsturm|Aguanta 2 minutos del asalto nocturno|Sobreviva 2 minutos ao ataque noturno
+Devler Günü|Day of Giants|Tag der Riesen|Día de gigantes|Dia dos gigantes
+Düşmanlar iri ve dayanıklı, sayıları az|Foes are big and tough, but fewer|Gegner sind groß und zäh, aber weniger|Enemigos grandes y duros, pero menos|Inimigos grandes e fortes, mas em menor número
+Acele Et|Hurry Up|Beeil dich|Date prisa|Corra
+Baskına yalnız 3 dakika var|Only 3 minutes until the raid|Nur 3 Minuten bis zum Sturm|Solo 3 minutos hasta el asalto|Só 3 minutos até o ataque
+Cam Post|Glass Skin|Glashaut|Piel de cristal|Pele de vidro
+Canın üçte bir, hasarın iki katı|A third of the health, twice the damage|Ein Drittel Leben, doppelter Schaden|Un tercio de vida, doble de daño|Um terço da vida, dobro do dano
+Tek Silah|One Weapon|Eine Waffe|Un arma|Uma arma
+Yalnız başlangıç silahın var|Only your starting weapon|Nur deine Startwaffe|Solo tu arma inicial|Só sua arma inicial
+Yaylı Zemin|Bouncy Floor|Federboden|Suelo elástico|Chão elástico
+Durmadan zıplarsın, yerçekimi az|You never stop hopping, low gravity|Du hüpfst ständig, wenig Schwerkraft|Saltas sin parar, poca gravedad|Você pula sem parar, pouca gravidade
+Kuru Kese|Empty Purse|Leere Börse|Bolsa vacía|Bolsa vazia
+Sandık ve satıcı yok|No chests or merchants|Keine Truhen und Händler|Sin cofres ni mercaderes|Sem baús nem mercadores
+Zifiri|Pitch Black|Stockdunkel|Oscuridad total|Breu total
+Göz gözü görmüyor|You can barely see|Man sieht kaum etwas|Apenas se ve nada|Mal dá para enxergar
+Göz Seli|Flood of Eyes|Augenflut|Marea de ojos|Enxurrada de olhos
+Yalnız gözler gelir, ama iki kat|Only eyes, but twice as many|Nur Augen, aber doppelt so viele|Solo ojos, pero el doble|Só olhos, mas em dobro
+Hız iksiri|Speed potion|Tempotrank|Poción veloz|Poção de velocidade
+Koşu hızı +50%|Move speed +50%|Lauftempo +50%|Velocidad +50%|Velocidade +50%
+Öfke iksiri|Rage potion|Wuttrank|Poción de furia|Poção de fúria
+Hasar iki katı|Double damage|Doppelter Schaden|Daño doble|Dano em dobro
+Demir iksiri|Iron potion|Eisentrank|Poción de hierro|Poção de ferro
+Hasar almazsın|You take no damage|Du nimmst keinen Schaden|No recibes daño|Você não sofre dano
+Ayaz iksiri|Frost potion|Frosttrank|Poción de escarcha|Poção de gelo
+Herkes donar|Everyone freezes|Alle frieren ein|Todos se congelan|Todos congelam
+Altın iksiri|Gold potion|Goldtrank|Poción de oro|Poção de ouro
+Altın üç katı|Triple gold|Dreifaches Gold|Oro triple|Ouro triplo
+Mıknatıs iksiri|Magnet potion|Magnettrank|Poción imán|Poção ímã
+Yerdeki her şey sana gelir|Everything on the ground comes to you|Alles am Boden kommt zu dir|Todo lo del suelo viene a ti|Tudo no chão vem até você
+Testi|Jug|Krug|Jarra|Jarro
+Fener|Lantern|Laterne|Farol|Lanterna
+Halı|Carpet|Teppich|Alfombra|Tapete
+Mangal|Brazier|Kohlebecken|Brasero|Braseiro
+Değirmen|Millstone|Mühlstein|Muela|Mó
+Süpürge|Broom|Besen|Escoba|Vassoura
+Sabun|Soap|Seife|Jabón|Sabão
+Örs|Anvil|Amboss|Yunque|Bigorna
+Sahte Sandık|Fake Chest|Falsche Truhe|Cofre falso|Baú falso
+Dev Küp|Titan Jar|Titanenkrug|Vasija titán|Vaso titã
+Teras Devi|Terrace Giant|Terrassenriese|Gigante de terraza|Gigante do terraço
+Kor Kazan|Ember Cauldron|Glutkessel|Caldero de brasas|Caldeirão de brasas
+Buz Çaydanlık|Frost Kettle|Frostkessel|Tetera helada|Chaleira gelada
+Patron kapısı|Boss gate|Bosstor|Portal del jefe|Portão do chefe
+Sandık|Chest|Truhe|Cofre|Baú
+Dilek ağacı|Wishing tree|Wunschbaum|Árbol de deseos|Árvore dos desejos
+Meydan okuma|Challenge|Herausforderung|Reto|Desafio
+Satıcı|Merchant|Händler|Mercader|Mercador
+Fırlatan baca|Launch vent|Luftschacht|Chimenea|Chaminé
+Küp|Pot|Krug|Vasija|Vaso
+Koca düşman|Giant|Riese|Gigante|Gigante
+Sol tarafı sürükle, koş|Drag on the left to run|Links ziehen zum Laufen|Arrastra a la izquierda para correr|Arraste à esquerda para correr
+Hop düğmesine basılı tut, zıpla|Hold the hop button to jump|Hüpfknopf halten zum Springen|Mantén el botón de salto|Segure o botão de pulo
+Kırmızı düğme: sürüye tosla!|Red button: toss the horde!|Roter Knopf: Ramme die Horde!|Botón rojo: ¡embiste a la horda!|Botão vermelho: atropele a horda!
+Küpleri kır, sandık için altın topla|Break pots, collect gold for chests|Zerbrich Krüge, sammle Gold für Truhen|Rompe vasijas y junta oro para cofres|Quebre vasos e junte ouro para baús
+Dilek ağacının altında bekle|Wait under a wishing tree|Warte unter einem Wunschbaum|Espera bajo un árbol de deseos|Espere sob uma árvore dos desejos
+Müzik|Music|Musik|Música|Música
+Efekt sesleri|Sound effects|Soundeffekte|Efectos de sonido|Efeitos sonoros
+Bakış hızı|Camera speed|Kameratempo|Velocidad de cámara|Velocidade da câmera
+Oto|Auto|Auto|Auto|Auto
+Düşük|Low|Niedrig|Baja|Baixa
+Orta|Medium|Mittel|Media|Média
+Yüksek|High|Hoch|Alta|Alta
+Görevler|Quests|Aufgaben|Misiones|Missões
+Mağaza|Shop|Laden|Tienda|Loja
+Defter|Notebook|Notizbuch|Cuaderno|Caderno
+Sınavlar|Trials|Prüfungen|Pruebas|Provações
+Günün turu|Daily run|Tagesrunde|Partida diaria|Partida do dia
+Silah|Weapon|Waffe|Arma|Arma
+Motif|Pattern|Muster|Motivo|Padrão
+Tılsım|Charm|Talisman|Talismán|Talismã
+Düşman|Enemy|Gegner|Enemigo|Inimigo
+Sv 1|Lv 1|Lv 1|Nv 1|Nv 1
+Oyna|Play|Spielen|Jugar|Jogar
+Ayarlar|Settings|Optionen|Ajustes|Ajustes
+Kahramanını seç|Pick your hero|Wähle deinen Helden|Elige tu héroe|Escolha seu herói
+Başla|Start|Start|Empezar|Começar
+Geç|Skip|Überspringen|Saltar|Pular
+Mola|Paused|Pause|Pausa|Pausa
+Devam et|Resume|Weiter|Continuar|Continuar
+Turu bitir|End run|Runde beenden|Terminar partida|Encerrar partida
+Ana ekran|Main menu|Hauptmenü|Menú principal|Menu principal
+Geri dön|Back|Zurück|Volver|Voltar
+Tamam|Done|Fertig|Listo|Pronto
+Haritaya dokun, hedef koy|Tap the map to set a marker|Tippe auf die Karte, um ein Ziel zu setzen|Toca el mapa para marcar un destino|Toque no mapa para marcar um destino
+Hedefi sil|Clear marker|Ziel löschen|Borrar marca|Apagar marca
+Oyuna dön|Back to game|Zurück zum Spiel|Volver al juego|Voltar ao jogo
++{0} altın|+{0} gold|+{0} Gold|+{0} de oro|+{0} de ouro
+4. motif yuvası|4th pattern slot|4. Musterplatz|4.º espacio de motivo|4º espaço de padrão
+4. silah yuvası|4th weapon slot|4. Waffenplatz|4.º espacio de arma|4º espaço de arma
+Aç|Turn on|An|Activar|Ativar
+Açık|On|An|Sí|Ligado
+Açılanlar|Unlocked|Freigeschaltet|Desbloqueado|Desbloqueado
+Bedava|Free|Gratis|Gratis|Grátis
+Bedava sandık seni bekliyor|A free chest is waiting|Eine Gratistruhe wartet|Te espera un cofre gratis|Um baú grátis espera por você
+Birini seç|Pick one|Wähle eins|Elige una|Escolha uma
+Bu sefer olmadı|Not this time|Diesmal nicht|Esta vez no|Não foi dessa vez
+Bugünkü en iyin|Your best today|Dein Bestwert heute|Tu mejor de hoy|Seu melhor de hoje
+Bütün görevler tamam!|All quests done!|Alle Aufgaben erledigt!|¡Todas las misiones listas!|Todas as missões prontas!
+Can|Health|Leben|Vida|Vida
+Dayanabildiğin kadar dayan|Hold out as long as you can|Halte so lange durch, wie du kannst|Aguanta todo lo que puedas|Aguente o quanto puder
+Devirdiklerin|What you have defeated|Was du besiegt hast|Lo que has derrotado|O que você derrotou
+Devrilen|Defeated|Besiegt|Derrotados|Derrotados
+Değiştir ({0})|Reroll ({0})|Neu ({0})|Cambiar ({0})|Trocar ({0})
+Dil|Language|Sprache|Idioma|Idioma
+Dokun: bir daha kartlarda çıkmasın ya da geri gelsin|Tap to remove it from your cards or bring it back|Tippen, um es aus den Karten zu nehmen oder zurückzuholen|Toca para quitarlo de tus cartas o recuperarlo|Toque para tirar das cartas ou trazer de volta
+En iyi|Best|Bestwert|Mejor|Melhor
+En yakın ödül|Next reward|Nächste Belohnung|Próxima recompensa|Próxima recompensa
+Gece|Night|Nacht|Noche|Noite
+Gece baskını!|Night raid!|Nachtsturm!|¡Asalto nocturno!|Ataque noturno!
+Geceye devam|Continue into the night|Weiter in die Nacht|Seguir en la noche|Seguir pela noite
+Gezgin satıcı|Travelling merchant|Fahrender Händler|Mercader viajero|Mercador viajante
+Görev tamam|Quest done|Aufgabe erledigt|Misión cumplida|Missão cumprida
+Görüntü kalitesi|Graphics|Grafik|Gráficos|Gráficos
+Harita|Map|Karte|Mapa|Mapa
+Harita kilitli|Map locked|Karte gesperrt|Mapa bloqueado|Mapa bloqueado
+Hasar dağılımı|Damage breakdown|Schadensverteilung|Reparto de daño|Divisão do dano
+Hız|Speed|Tempo|Velocidad|Velocidade
+Kahraman|Hero|Held|Héroe|Herói
+Kalk ayağa!|Get up!|Steh auf!|¡Arriba!|Levante!
+Kapalı|Off|Aus|No|Desligado
+Kazanılan altın|Gold earned|Gold verdient|Oro ganado|Ouro ganho
+Kilitli|Locked|Gesperrt|Bloqueado|Bloqueado
+Koca {0} geliyor!|Giant {0} incoming!|Achtung, Riese: {0}!|¡Llega un gigante: {0}!|Gigante chegando: {0}!
+Kostüm {0}/3|Outfit {0}/3|Outfit {0}/3|Traje {0}/3|Traje {0}/3
+Meydan okuma kazanıldı!|Challenge won!|Herausforderung gewonnen!|¡Reto superado!|Desafio vencido!
+Meydan okuma!|Challenge!|Herausforderung!|¡Reto!|Desafio!
+Normal kurallar|Normal rules|Normale Regeln|Reglas normales|Regras normais
+Puan|Score|Punkte|Puntos|Pontos
+Sahte sandık!|Fake chest!|Falsche Truhe!|¡Cofre falso!|Baú falso!
+Sandıklardan çıkanlar|Found in chests|In Truhen gefunden|Encontrados en cofres|Encontrados em baús
+Sen|You|Du|Tú|Você
+Seviye|Level|Level|Nivel|Nível
+Seviye {0}|Level {0}|Level {0}|Nivel {0}|Nível {0}
+Seç|Select|Wählen|Elegir|Escolher
+Seçili|Selected|Gewählt|Elegida|Escolhida
+Sv|Lv|Lv|Nv|Nv
+Süper silah|Super weapon|Superwaffe|Superarma|Superarma
+Sınav yok|No trial|Keine Prüfung|Sin prueba|Sem provação
+Sınav: yok|Trial: none|Prüfung: keine|Prueba: no|Provação: não
+Tam ekran, yan|Full screen, sideways|Vollbild quer|Pantalla completa|Tela cheia
+Tekrar oyna|Play again|Nochmal|Jugar otra vez|Jogar de novo
+Telefonunu yan çevir|Turn your phone sideways|Dreh dein Handy quer|Gira el teléfono|Vire o celular de lado
+Titreşim|Vibration|Vibration|Vibración|Vibração
+Tos!|Toss!|Wumms!|¡Topetazo!|Marrada!
+Turun kuralını değiştirir, ödülü artırır|Changes the rules, raises the reward|Ändert die Regeln, erhöht die Belohnung|Cambia las reglas y sube el premio|Muda as regras e aumenta o prêmio
+Tılsımlar|Charms|Talismane|Talismanes|Talismãs
+Vazgeç|Cancel|Abbrechen|Cancelar|Cancelar
+Yavaş|Slow|Langsam|Lenta|Lenta
+Yeni motif|New pattern|Neues Muster|Motivo nuevo|Padrão novo
+Yeni rekor!|New record!|Neuer Rekord!|¡Nuevo récord!|Novo recorde!
+Yeni silah|New weapon|Neue Waffe|Arma nueva|Arma nova
+Zafer!|Victory!|Sieg!|¡Victoria!|Vitória!
+{0} / {1} tamam|{0} / {1} done|{0} / {1} erledigt|{0} / {1} listas|{0} / {1} prontas
+{0} altın|{0} gold|{0} Gold|{0} de oro|{0} de ouro
+{0} altına al|Buy for {0} gold|Für {0} Gold kaufen|Comprar por {0}|Comprar por {0}
+{0} altının var|You have {0} gold|Du hast {0} Gold|Tienes {0} de oro|Você tem {0} de ouro
+{0} altının var, bir tane alabilirsin|You have {0} gold, pick one item|Du hast {0} Gold, wähle ein Teil|Tienes {0} de oro, elige un objeto|Você tem {0} de ouro, escolha um item
+{0} bununla süper olur|Turns {0} super|Macht {0} super|Mejora {0} a superarma|Transforma {0} em superarma
+{0} devrildi|{0} defeated|{0} besiegt|{0} derrotados|{0} derrotados
+{0} devrildi!|{0} defeated!|{0} besiegt!|¡{0} ha caído!|{0} caiu!
+{0} dilek|{0} wish|Wunsch, {0}|Deseo, {0}|Pedido, {0}
+{0} tılsım|{0} charm|Talisman, {0}|Talismán, {0}|Talismã, {0}
+Çık|Exit|Beenden|Salir|Sair
+Önce {0} zorlukta bu haritanın patronunu devir|Beat this map's boss on {0} first|Besiege zuerst den Boss dieser Karte auf {0}|Vence antes al jefe de este mapa en {0}|Vença antes o chefe deste mapa no {0}
+İki kocayı devir, sandığı kap|Defeat two giants, grab the chest|Besiege zwei Riesen, hol dir die Truhe|Derrota a dos gigantes y toma el cofre|Derrote dois gigantes e pegue o baú
+İkinci can kullanıldı|Second life used|Zweites Leben verbraucht|Segunda vida usada|Segunda vida usada
+İlk zafer ödülü|First win reward|Belohnung für ersten Sieg|Premio por la primera victoria|Prêmio da primeira vitória
+Kırmızı halkanın üstünden hopla|Hop over the red ring|Hüpfe über den roten Ring|Salta sobre el anillo rojo|Pule o anel vermelho
+Günün turu tamam|Daily run complete|Tagesrunde geschafft|Partida diaria superada|Partida do dia concluída
+sn|s|s|s|s
+Hazırlanıyor…|Loading…|Lädt…|Cargando…|Carregando…
